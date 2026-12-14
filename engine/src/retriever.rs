@@ -243,10 +243,20 @@ pub fn retrieve(
             1.0
         };
 
+        // Multi-turn topic continuity boost when coreference/ellipsis resolved
+        let topic_boost = if analysis.coreference_resolved
+            && !state.active_topic.is_empty()
+            && header.topic == state.active_topic
+        {
+            0.26
+        } else {
+            0.0
+        };
+
         // Multi-turn novelty decay so follow-up turns prefer unseen complementary blocks
         let novelty_factor = if shown_set.contains(&doc_id) { 0.72 } else { 1.0 };
 
-        let combined = (bm25_s * 0.48 + graph_s * 0.16 + vec_s * 0.36 + entity_boost + intent_boost)
+        let combined = (bm25_s * 0.48 + graph_s * 0.16 + vec_s * 0.36 + entity_boost + intent_boost + topic_boost)
             * (0.85 + 0.15 * header.quality)
             * domain_mismatch_penalty
             * novelty_factor;

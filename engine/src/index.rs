@@ -93,6 +93,7 @@ pub struct NullIndex {
 
 #[derive(Debug, Clone)]
 pub struct DocHeader {
+    pub topic: String,
     pub intent: String,
     pub role: String,
     pub entities_lower: Vec<String>,
@@ -222,6 +223,7 @@ impl NullIndex {
                     ents_lower.push(trimmed.to_lowercase());
                 }
                 idx.doc_headers.push(DocHeader {
+                    topic: atom.topic,
                     intent: atom.intent,
                     role: atom.role,
                     entities_lower: ents_lower,

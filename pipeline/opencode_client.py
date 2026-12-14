@@ -34,7 +34,15 @@ RATE_LIMIT_SIGNALS = (
     "free tier",
     "daily limit",
     "credit",
+    "billing",
+    "payment required",
+    "402",
+    "overloaded",
 )
+
+
+class QuotaExhaustedError(RuntimeError):
+    """Raised when both primary and fallback OpenCode models have exhausted their limits."""
 
 
 def find_opencode_bin() -> str:
@@ -112,7 +120,14 @@ class OpenCodeClient:
         self._lock = threading.Lock()
         self._active_model = primary_model
         self._primary_consecutive_errors = 0
+        self._fallback_consecutive_limit_errors = 0
+        self._all_exhausted = False
         self.stats = OpenCodeStats()
+
+    @property
+    def all_exhausted(self) -> bool:
+        with self._lock:
+            return self._all_exhausted
 
     @property
     def active_model(self) -> str:
@@ -190,8 +205,14 @@ class OpenCodeClient:
 
     def generate_json(self, prompt: str, retries: int = 2) -> tuple[Any, str]:
         """Call OpenCode expecting a JSON response. Returns (parsed_json, model_used)."""
+        if self.all_exhausted:
+            raise QuotaExhaustedError("Both primary and fallback OpenCode models are exhausted.")
+
         last_error = ""
         for attempt in range(retries + 1):
+            if self.all_exhausted:
+                raise QuotaExhaustedError("Both primary and fallback OpenCode models are exhausted.")
+
             model = self.active_model
             with self._lock:
                 self.stats.calls_by_model[model] = self.stats.calls_by_model.get(model, 0) + 1
@@ -215,12 +236,27 @@ class OpenCodeClient:
                     if should_switch:
                         self._switch_to_fallback(f"consecutive errors: {err}")
                         continue
-                time.sleep(1.0 * (attempt + 1))
+                else:
+                    # Currently on fallback model — detect when fallback quota is also exhausted
+                    if self._is_rate_limit(err):
+                        with self._lock:
+                            self._fallback_consecutive_limit_errors += 1
+                            exhausted = self._fallback_consecutive_limit_errors >= 3
+                            if exhausted:
+                                self._all_exhausted = True
+                        if exhausted:
+                            raise QuotaExhaustedError(
+                                f"Fallback model {self.fallback_model} also hit usage limit: {err[:220]}"
+                            )
+                time.sleep(1.5 * (attempt + 1))
                 continue
 
             if model == self.primary_model:
                 with self._lock:
                     self._primary_consecutive_errors = 0
+            else:
+                with self._lock:
+                    self._fallback_consecutive_limit_errors = 0
 
             try:
                 parsed = extract_json_payload(text)

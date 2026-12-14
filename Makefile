@@ -1,10 +1,13 @@
-.PHONY: synth expand index export-edge build run eval eval-llm fill-gaps
+.PHONY: synth expand uni-blitz index export-edge build run eval eval-uni eval-llm fill-gaps
 
 PYTHON ?= /opt/homebrew/bin/python3
 PORT ?= 8765
 
 synth:
 	$(PYTHON) pipeline/synthesize.py --workers 4 --atoms-per-topic 8
+
+uni-blitz:
+	$(PYTHON) pipeline/university_blitz.py --workers 6 --atoms-per-topic 10 --max-expansion-rounds 20
 
 expand:
 	$(PYTHON) pipeline/synthesize.py --expand-domain "$(DOMAIN)" --expand-count 6 --workers 4
@@ -23,6 +26,9 @@ run:
 
 eval:
 	$(PYTHON) eval/benchmark.py --url http://127.0.0.1:$(PORT)
+
+eval-uni:
+	$(PYTHON) eval/benchmark_university.py --url http://127.0.0.1:$(PORT)
 
 eval-llm:
 	$(PYTHON) eval/benchmark.py --url http://127.0.0.1:$(PORT) --compare-llm

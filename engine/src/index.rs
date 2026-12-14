@@ -211,13 +211,19 @@ impl NullIndex {
         };
 
         // Build compact in-memory entity dictionary & doc headers from mmap
+        const GENERIC_NON_ENTITIES: &[&str] = &[
+            "常见误区", "注意事项", "避坑", "方法", "技巧", "建议", "攻略", "指南",
+            "缺点", "优点", "区别", "对比", "原因", "原理", "例子", "案例", "问题",
+            "怎么选", "怎么办", "如何", "总结", "清单", "步骤", "方案", "心态",
+            "沟通", "规划", "选择", "时间", "效率", "成本", "风险", "安全",
+        ];
         let mut entity_set: HashSet<String> = HashSet::new();
         for doc_id in 0..n_docs as u32 {
             if let Some(atom) = idx.get_atom(doc_id) {
                 let mut ents_lower = Vec::with_capacity(atom.entities.len());
                 for e in &atom.entities {
                     let trimmed = e.trim();
-                    if trimmed.chars().count() >= 2 {
+                    if trimmed.chars().count() >= 2 && !GENERIC_NON_ENTITIES.contains(&trimmed) {
                         entity_set.insert(trimmed.to_string());
                     }
                     ents_lower.push(trimmed.to_lowercase());

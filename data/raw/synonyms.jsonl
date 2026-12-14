@@ -3389,3 +3389,779 @@
 {"term": "学期归档", "expansions": ["归档页", "历史学期", "Archive"], "weight": 0.84, "kind": "synonym"}
 {"term": "保研", "expansions": ["推荐免试研究生", "推免", "保研资格"], "weight": 0.92, "kind": "synonym"}
 {"term": "绩点", "expansions": ["GPA", "平均学分绩点", "grade point average"], "weight": 0.94, "kind": "bilingual"}
+{"term": "Ob", "expansions": ["Obsidian", "本地双链笔记软件"], "weight": 0.85, "kind": "colloquial"}
+{"term": "双链", "expansions": ["双向链接", "backlink"], "weight": 0.95, "kind": "colloquial"}
+{"term": "db 视图", "expansions": ["数据库视图", "database view"], "weight": 0.88, "kind": "bilingual"}
+{"term": "本地 md", "expansions": ["本地 Markdown", "Markdown 纯文本文件"], "weight": 0.9, "kind": "colloquial"}
+{"term": "云同步", "expansions": ["云同步", "多端同步", "sync"], "weight": 0.9, "kind": "synonym"}
+{"term": "第二大脑", "expansions": ["个人知识管理", "PKM", "知识库"], "weight": 0.85, "kind": "colloquial"}
+{"term": "期末周", "expansions": ["期末复习周", "考试周"], "weight": 0.95, "kind": "colloquial"}
+{"term": "ddl", "expansions": ["截止日期", "作业提交期限"], "weight": 0.95, "kind": "bilingual"}
+{"term": "赶due", "expansions": ["赶作业截止", "赶 DDL"], "weight": 0.85, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程"], "weight": 0.9, "kind": "colloquial"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.9, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT 汇报"], "weight": 0.9, "kind": "colloquial"}
+{"term": "edu 邮箱", "expansions": ["教育邮箱", "学校邮箱"], "weight": 0.9, "kind": "colloquial"}
+{"term": "手写党", "expansions": ["iPad 手写笔记用户", "Apple Pencil 批注场景"], "weight": 0.8, "kind": "colloquial"}
+{"term": "MOC", "expansions": ["内容地图", "Map of Content", "主题索引页"], "weight": 0.85, "kind": "bilingual"}
+{"term": "3-2-1", "expansions": ["3-2-1 备份原则", "三份副本两种介质一份异地"], "weight": 0.95, "kind": "synonym"}
+{"term": "三二一备份", "expansions": ["3-2-1 备份原则"], "weight": 0.85, "kind": "colloquial"}
+{"term": "移动硬盘", "expansions": ["外置硬盘", "便携式硬盘", "机械移动硬盘"], "weight": 0.9, "kind": "synonym"}
+{"term": "机械盘", "expansions": ["机械硬盘", "HDD"], "weight": 0.85, "kind": "colloquial"}
+{"term": "冷备", "expansions": ["冷备份", "离线备份", "网盘冷备"], "weight": 0.85, "kind": "colloquial"}
+{"term": "网盘冷备", "expansions": ["云端冷备份", "网盘归档备份", "加密压缩后上传网盘"], "weight": 0.85, "kind": "synonym"}
+{"term": "云盘", "expansions": ["网盘", "云端存储服务"], "weight": 0.9, "kind": "synonym"}
+{"term": "同步盘", "expansions": ["云同步服务", "实时同步网盘", "网盘同步"], "weight": 0.8, "kind": "synonym"}
+{"term": "时间机器", "expansions": ["Time Machine", "macOS 时间机器备份"], "weight": 0.9, "kind": "bilingual"}
+{"term": "文件历史", "expansions": ["文件历史版本", "Windows 文件历史记录", "历史版本恢复"], "weight": 0.85, "kind": "colloquial"}
+{"term": "版本回滚", "expansions": ["版本恢复", "历史版本还原"], "weight": 0.8, "kind": "synonym"}
+{"term": "加密压缩", "expansions": ["加密压缩包", "带密码的压缩文件", "AES-256 加密归档"], "weight": 0.85, "kind": "synonym"}
+{"term": "换机", "expansions": ["换电脑", "换机迁移", "设备数据迁移"], "weight": 0.85, "kind": "colloquial"}
+{"term": "毕设", "expansions": ["毕业论文", "毕业设计"], "weight": 0.9, "kind": "colloquial"}
+{"term": "U盘", "expansions": ["USB 闪存盘", "闪存盘"], "weight": 0.8, "kind": "synonym"}
+{"term": "百度云", "expansions": ["百度网盘"], "weight": 0.95, "kind": "synonym"}
+{"term": "阿里", "expansions": ["阿里云盘", "阿里云盘分享链接"], "weight": 0.78, "kind": "colloquial"}
+{"term": "坚果", "expansions": ["坚果云", "坚果云盘"], "weight": 0.78, "kind": "colloquial"}
+{"term": "微软盘", "expansions": ["OneDrive", "微软 OneDrive"], "weight": 0.82, "kind": "colloquial"}
+{"term": "苹果云", "expansions": ["iCloud", "iCloud 云盘"], "weight": 0.86, "kind": "colloquial"}
+{"term": "校园号", "expansions": ["校园账号", "学校统一身份认证账号", "教育邮箱账号"], "weight": 0.9, "kind": "colloquial"}
+{"term": "edu邮箱", "expansions": ["教育邮箱", "校园邮箱", "学校 Microsoft 365 账号"], "weight": 0.88, "kind": "bilingual"}
+{"term": "同步盘", "expansions": ["实时同步网盘", "文件同步工具", "云同步盘"], "weight": 0.9, "kind": "synonym"}
+{"term": "资源盘", "expansions": ["资料共享网盘", "课程资源网盘", "大容量归档盘"], "weight": 0.82, "kind": "hypernym"}
+{"term": "白嫖", "expansions": ["免费版", "免费套餐", "免费额度"], "weight": 0.8, "kind": "colloquial"}
+{"term": "限速", "expansions": ["非会员下载限速", "带宽限制", "下载速度限制"], "weight": 0.86, "kind": "synonym"}
+{"term": "拼车", "expansions": ["会员合租", "共享会员套餐", "拼车开会员"], "weight": 0.8, "kind": "colloquial"}
+{"term": "毕业清号", "expansions": ["毕业账号回收", "离校账号停用", "校园账号注销"], "weight": 0.85, "kind": "colloquial"}
+{"term": "历史版本", "expansions": ["版本历史", "文件回滚", "历史版本恢复"], "weight": 0.85, "kind": "synonym"}
+{"term": "3-2-1备份", "expansions": ["三二一备份原则", "3份副本2种介质1份异地"], "weight": 0.85, "kind": "hypernym"}
+{"term": "WSL", "expansions": ["WSL2", "Windows Subsystem for Linux", "Windows 的 Linux 子系统"], "weight": 0.95, "kind": "bilingual"}
+{"term": "双系统", "expansions": ["双启动", "Dual Boot", "Windows+Ubuntu 双系统"], "weight": 0.9, "kind": "synonym"}
+{"term": "虚拟机", "expansions": ["VM", "Virtual Machine", "VMware/VirtualBox 虚拟机"], "weight": 0.9, "kind": "synonym"}
+{"term": "乌班图", "expansions": ["Ubuntu", "Ubuntu Linux"], "weight": 0.85, "kind": "bilingual"}
+{"term": "小企鹅", "expansions": ["Linux", "Linux 系统"], "weight": 0.8, "kind": "colloquial"}
+{"term": "黑框框", "expansions": ["命令行", "Terminal", "Shell 终端"], "weight": 0.85, "kind": "colloquial"}
+{"term": "给权限", "expansions": ["sudo", "管理员权限", "root 权限"], "weight": 0.85, "kind": "colloquial"}
+{"term": "换源", "expansions": ["更换 apt 软件源", "配置镜像源"], "weight": 0.9, "kind": "synonym"}
+{"term": "裸机", "expansions": ["物理机", "宿主机", "Bare Metal"], "weight": 0.8, "kind": "synonym"}
+{"term": "炼丹", "expansions": ["训练深度学习模型", "GPU 训练"], "weight": 0.8, "kind": "colloquial"}
+{"term": "机房卡", "expansions": ["实验室 GPU 服务器", "集群账号", "计算节点"], "weight": 0.8, "kind": "colloquial"}
+{"term": "计科", "expansions": ["计算机科学与技术", "CS 专业"], "weight": 0.85, "kind": "colloquial"}
+{"term": "软工", "expansions": ["软件工程", "SE 专业"], "weight": 0.85, "kind": "colloquial"}
+{"term": "蓝屏", "expansions": ["系统蓝屏崩溃", "BSOD"], "weight": 0.8, "kind": "colloquial"}
+{"term": "删库跑路", "expansions": ["rm -rf 误删", "误删数据"], "weight": 0.8, "kind": "colloquial"}
+{"term": "飞盘", "expansions": ["极限飞盘", "Ultimate Frisbee", "Ultimate"], "weight": 0.92, "kind": "colloquial"}
+{"term": "正手", "expansions": ["forehand", "正手掷盘", "外侧掷盘"], "weight": 0.86, "kind": "bilingual"}
+{"term": "反手", "expansions": ["backhand", "反手掷盘"], "weight": 0.86, "kind": "bilingual"}
+{"term": "得分区", "expansions": ["end zone", "达阵区", "端区"], "weight": 0.82, "kind": "synonym"}
+{"term": "飞盘精神", "expansions": ["Spirit of the Game", "SOTG", "飞盘礼仪"], "weight": 0.82, "kind": "bilingual"}
+{"term": "自裁", "expansions": ["自我裁判", "self-officiating", "自己吹犯规"], "weight": 0.78, "kind": "colloquial"}
+{"term": "pickup", "expansions": ["野盘", "随机组队局", "约盘"], "weight": 0.8, "kind": "bilingual"}
+{"term": "huck", "expansions": ["长传", "甩大盘", "开大脚"], "weight": 0.75, "kind": "colloquial"}
+{"term": "layout", "expansions": ["鱼跃扑盘", "飞扑", "扑救"], "weight": 0.75, "kind": "bilingual"}
+{"term": "stall", "expansions": ["读秒", "十秒违例", "stall count"], "weight": 0.76, "kind": "colloquial"}
+{"term": "百团大战", "expansions": ["社团招新", "摆摊招新", "社团纳新"], "weight": 0.8, "kind": "hypernym"}
+{"term": "早八", "expansions": ["上午第一节课", "早课", "八点的课"], "weight": 0.88, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程", "混学分课"], "weight": 0.84, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报", "presentation"], "weight": 0.86, "kind": "bilingual"}
+{"term": "碎钉鞋", "expansions": ["足球钉鞋", "TF钉鞋", "人工草地钉鞋"], "weight": 0.76, "kind": "synonym"}
+{"term": "深水证", "expansions": ["深水合格证", "深水区准入证"], "weight": 0.95, "kind": "synonym"}
+{"term": "游泳课", "expansions": ["游泳选修课", "体育游泳课"], "weight": 0.92, "kind": "colloquial"}
+{"term": "分班测", "expansions": ["游泳分班测试", "水平测试"], "weight": 0.88, "kind": "colloquial"}
+{"term": "恐水", "expansions": ["怕水", "水恐惧"], "weight": 0.9, "kind": "colloquial"}
+{"term": "泳镜", "expansions": ["游泳眼镜", "防雾泳镜"], "weight": 0.85, "kind": "synonym"}
+{"term": "泳帽", "expansions": ["游泳帽", "硅胶泳帽"], "weight": 0.85, "kind": "synonym"}
+{"term": "踩水", "expansions": ["立泳", "水中踩水"], "weight": 0.86, "kind": "synonym"}
+{"term": "换气", "expansions": ["呼吸练习", "水中换气"], "weight": 0.84, "kind": "synonym"}
+{"term": "抽筋", "expansions": ["肌肉痉挛", "腿抽筋"], "weight": 0.88, "kind": "synonym"}
+{"term": "呛水", "expansions": ["呛到水", "游泳喝水"], "weight": 0.85, "kind": "colloquial"}
+{"term": "抢课", "expansions": ["选课", "秒课"], "weight": 0.8, "kind": "colloquial"}
+{"term": "挂科", "expansions": ["不及格", "课程未通过"], "weight": 0.82, "kind": "colloquial"}
+{"term": "浮板", "expansions": ["打水板", "助浮板"], "weight": 0.78, "kind": "synonym"}
+{"term": "救生员", "expansions": ["lifeguard", "池边安全员"], "weight": 0.8, "kind": "bilingual"}
+{"term": "蛙泳", "expansions": ["breaststroke"], "weight": 0.8, "kind": "bilingual"}
+{"term": "拍子", "expansions": ["乒乓球拍", "球拍"], "weight": 0.9, "kind": "colloquial"}
+{"term": "成品拍", "expansions": ["成品乒乓球拍", "娱乐拍", "超市拍"], "weight": 0.88, "kind": "synonym"}
+{"term": "组装拍", "expansions": ["组装乒乓球拍", "DIY球拍", "自组拍", "粘拍"], "weight": 0.88, "kind": "synonym"}
+{"term": "胶皮", "expansions": ["乒乓球胶皮", "套胶", "皮子"], "weight": 0.86, "kind": "colloquial"}
+{"term": "反胶", "expansions": ["反胶套胶", "光面胶"], "weight": 0.9, "kind": "synonym"}
+{"term": "长胶", "expansions": ["长胶套胶", "怪胶"], "weight": 0.82, "kind": "colloquial"}
+{"term": "多球", "expansions": ["多球训练", "喂多球"], "weight": 0.92, "kind": "colloquial"}
+{"term": "喂球", "expansions": ["多球供球", "陪练喂球"], "weight": 0.84, "kind": "colloquial"}
+{"term": "发球机", "expansions": ["乒乓球自动发球机", "自动喂球机"], "weight": 0.9, "kind": "synonym"}
+{"term": "周训", "expansions": ["社团周训", "社团训练日", "例训"], "weight": 0.9, "kind": "colloquial"}
+{"term": "百团大战", "expansions": ["社团招新", "社团纳新"], "weight": 0.82, "kind": "colloquial"}
+{"term": "约球", "expansions": ["约乒乓球", "找搭子打球"], "weight": 0.86, "kind": "colloquial"}
+{"term": "野球", "expansions": ["无系统训练的对打", "以赛代练"], "weight": 0.8, "kind": "colloquial"}
+{"term": "小白", "expansions": ["零基础", "初学者", "新手"], "weight": 0.88, "kind": "hypernym"}
+{"term": "场子", "expansions": ["篮球场", "篮球场地"], "weight": 0.78, "kind": "colloquial"}
+{"term": "外场", "expansions": ["室外篮球场", "户外篮球场"], "weight": 0.82, "kind": "colloquial"}
+{"term": "野场", "expansions": ["室外篮球场", "免费开放球场"], "weight": 0.76, "kind": "colloquial"}
+{"term": "室内馆", "expansions": ["室内篮球馆", "风雨球馆"], "weight": 0.84, "kind": "colloquial"}
+{"term": "黄金档", "expansions": ["黄金时段", "高峰时段"], "weight": 0.88, "kind": "synonym"}
+{"term": "放号", "expansions": ["预约名额开放", "场地预约开放"], "weight": 0.85, "kind": "colloquial"}
+{"term": "蹲场", "expansions": ["抢预约名额", "守候临期退订"], "weight": 0.78, "kind": "colloquial"}
+{"term": "占场", "expansions": ["场地占用", "临时占场"], "weight": 0.9, "kind": "synonym"}
+{"term": "锁场", "expansions": ["预约锁定场地", "整场预约"], "weight": 0.82, "kind": "colloquial"}
+{"term": "包场", "expansions": ["整场预约", "全场锁定"], "weight": 0.84, "kind": "colloquial"}
+{"term": "爽约", "expansions": ["预约未到场", "预约违约"], "weight": 0.92, "kind": "synonym"}
+{"term": "鸽了", "expansions": ["临时爽约", "预约未到场"], "weight": 0.8, "kind": "colloquial"}
+{"term": "雨天退费", "expansions": ["雨天取消退款", "异常取消退款"], "weight": 0.87, "kind": "synonym"}
+{"term": "一卡通", "expansions": ["校园卡", "校园一卡通"], "weight": 0.93, "kind": "synonym"}
+{"term": "球场搭子", "expansions": ["球友", "拼场伙伴"], "weight": 0.79, "kind": "colloquial"}
+{"term": "约球", "expansions": ["组局打球", "约运动局", "发起球局"], "weight": 0.95, "kind": "colloquial"}
+{"term": "搭子", "expansions": ["运动伙伴", "球友", "一起打球的人"], "weight": 0.92, "kind": "colloquial"}
+{"term": "鸽子", "expansions": ["临时爽约", "取消不来", "放飞机"], "weight": 0.94, "kind": "colloquial"}
+{"term": "鸽王", "expansions": ["经常爽约的人", "取消专业户", "老放鸽子的人"], "weight": 0.9, "kind": "colloquial"}
+{"term": "AA", "expansions": ["平摊费用", "均摊", "各付各的"], "weight": 0.95, "kind": "colloquial"}
+{"term": "发车", "expansions": ["发起组局", "开团", "组织一场球"], "weight": 0.88, "kind": "colloquial"}
+{"term": "上车", "expansions": ["报名参加", "接龙加入", "算我一个"], "weight": 0.88, "kind": "colloquial"}
+{"term": "锁车", "expansions": ["人数已满", "截止报名", "场地已订"], "weight": 0.82, "kind": "colloquial"}
+{"term": "补位", "expansions": ["替补", "填补空缺", "临时加人"], "weight": 0.9, "kind": "synonym"}
+{"term": "养生局", "expansions": ["低强度娱乐局", "休闲局", "水局"], "weight": 0.86, "kind": "colloquial"}
+{"term": "硬核局", "expansions": ["高强度对抗局", "认真打", "上强度"], "weight": 0.84, "kind": "colloquial"}
+{"term": "对拉", "expansions": ["连续来回击球", "底线对抽", "拉球"], "weight": 0.8, "kind": "colloquial"}
+{"term": "野球", "expansions": ["非正式比赛", "随便打", "无裁判的球"], "weight": 0.82, "kind": "colloquial"}
+{"term": "场子", "expansions": ["场地", "球场", "球馆"], "weight": 0.85, "kind": "synonym"}
+{"term": "顶一下", "expansions": ["支持", "帮报名", "凑个人数"], "weight": 0.78, "kind": "colloquial"}
+{"term": "街舞社", "expansions": ["街舞社团", "舞蹈协会", "舞社"], "weight": 0.95, "kind": "synonym"}
+{"term": "试课", "expansions": ["体验课", "免费试听", "蹭课"], "weight": 0.93, "kind": "colloquial"}
+{"term": "零基础", "expansions": ["小白", "纯新手", "没底子"], "weight": 0.92, "kind": "colloquial"}
+{"term": "成品舞", "expansions": ["完整编舞", "整支舞", "出片舞"], "weight": 0.88, "kind": "synonym"}
+{"term": "扒舞", "expansions": ["看视频学动作", "扒视频", "对着视频抠动作"], "weight": 0.85, "kind": "colloquial"}
+{"term": "卡点", "expansions": ["踩点", "对拍", "卡音乐"], "weight": 0.9, "kind": "colloquial"}
+{"term": "律动", "expansions": ["groove", "身体律动", "跟着音乐晃"], "weight": 0.87, "kind": "bilingual"}
+{"term": "基本功", "expansions": ["基础功", "元素", "foundation"], "weight": 0.86, "kind": "synonym"}
+{"term": "报班", "expansions": ["买课", "办卡", "交学费"], "weight": 0.9, "kind": "colloquial"}
+{"term": "团课", "expansions": ["大班课", "集体课", "常规课"], "weight": 0.84, "kind": "synonym"}
+{"term": "私教", "expansions": ["一对一", "小课", "单独带"], "weight": 0.83, "kind": "synonym"}
+{"term": "招新", "expansions": ["纳新", "百团大战", "摆摊招人"], "weight": 0.88, "kind": "colloquial"}
+{"term": "出片", "expansions": ["拍视频", "作品视频", "录舞"], "weight": 0.82, "kind": "colloquial"}
+{"term": "地板动作", "expansions": ["power move", "技巧动作", "下地"], "weight": 0.8, "kind": "bilingual"}
+{"term": "社恐", "expansions": ["不敢跳", "怕被笑", "社恐星人"], "weight": 0.78, "kind": "colloquial"}
+{"term": "社费", "expansions": ["社团会费", "会员费", "社团年费"], "weight": 0.95, "kind": "colloquial"}
+{"term": "百团大战", "expansions": ["社团集中招新", "招新摆摊", "社团纳新"], "weight": 0.9, "kind": "colloquial"}
+{"term": "劝退", "expansions": ["不推荐加入", "避雷", "建议放弃"], "weight": 0.8, "kind": "colloquial"}
+{"term": "割韭菜", "expansions": ["被套路收费", "过度收费", "被薅羊毛"], "weight": 0.85, "kind": "colloquial"}
+{"term": "画饼", "expansions": ["空头承诺", "夸大宣传", "口头福利"], "weight": 0.85, "kind": "colloquial"}
+{"term": "水社团", "expansions": ["挂名社团", "活动少的社团", "管理松散的社团"], "weight": 0.78, "kind": "colloquial"}
+{"term": "退坑", "expansions": ["退社", "退出社团", "不再参加"], "weight": 0.82, "kind": "colloquial"}
+{"term": "翘训", "expansions": ["缺席训练", "无故缺勤", "逃训"], "weight": 0.8, "kind": "colloquial"}
+{"term": "试训", "expansions": ["体验训练", "试听训练", "跟训体验"], "weight": 0.85, "kind": "synonym"}
+{"term": "年费", "expansions": ["年度会费", "社团年费", "学年会费"], "weight": 0.9, "kind": "synonym"}
+{"term": "队服", "expansions": ["社团统一服装", "训练服", "比赛服"], "weight": 0.88, "kind": "synonym"}
+{"term": "教练证", "expansions": ["教练员资格证", "国家职业资格证书", "项目协会认证"], "weight": 0.85, "kind": "synonym"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.95, "kind": "colloquial"}
+{"term": "满课", "expansions": ["全天有课", "课程排满"], "weight": 0.9, "kind": "colloquial"}
+{"term": "club fee", "expansions": ["社团会费", "会员费", "sports club membership fee"], "weight": 0.8, "kind": "bilingual"}
+{"term": "通勤车", "expansions": ["城市通勤自行车", "平把通勤车"], "weight": 0.9, "kind": "synonym"}
+{"term": "公路车", "expansions": ["弯把公路车", "竞速自行车"], "weight": 0.9, "kind": "synonym"}
+{"term": "拉练", "expansions": ["车队集训", "周末长距离骑行"], "weight": 0.85, "kind": "colloquial"}
+{"term": "夜骑", "expansions": ["夜间骑行", "晚上骑车"], "weight": 0.85, "kind": "colloquial"}
+{"term": "破风", "expansions": ["蹭风", "跟车减阻", "尾流跟骑"], "weight": 0.8, "kind": "colloquial"}
+{"term": "被拉爆", "expansions": ["掉队", "跟不上集团", "体力透支"], "weight": 0.8, "kind": "colloquial"}
+{"term": "补给", "expansions": ["途中能量补充", "水和能量胶"], "weight": 0.8, "kind": "colloquial"}
+{"term": "骑行裤", "expansions": ["带垫骑行短裤", "背带骑行裤"], "weight": 0.8, "kind": "synonym"}
+{"term": "U锁", "expansions": ["U型锁", "马蹄锁"], "weight": 0.85, "kind": "colloquial"}
+{"term": "头盔", "expansions": ["骑行头盔", "安全帽"], "weight": 0.85, "kind": "synonym"}
+{"term": "百团大战", "expansions": ["社团招新", "社团纳新集市"], "weight": 0.85, "kind": "colloquial"}
+{"term": "巡航", "expansions": ["均速", "平均骑行速度"], "weight": 0.8, "kind": "colloquial"}
+{"term": "萌新", "expansions": ["新手", "入门骑友"], "weight": 0.75, "kind": "colloquial"}
+{"term": "蛇咬", "expansions": ["pinch flat", "内胎对冲爆胎"], "weight": 0.75, "kind": "bilingual"}
+{"term": "开门杀", "expansions": ["路边车辆突然开门碰撞", "停靠车辆开门事故"], "weight": 0.8, "kind": "colloquial"}
+{"term": "崴脚", "expansions": ["踝关节扭伤", "脚踝扭伤", "踝关节韧带损伤"], "weight": 0.95, "kind": "colloquial"}
+{"term": "RICE", "expansions": ["休息冰敷加压抬高", "急性期处理四步法", "Rest Ice Compression Elevation"], "weight": 0.95, "kind": "bilingual"}
+{"term": "校医院", "expansions": ["校医务室", "校医室", "学校卫生所", "校内门诊部"], "weight": 0.9, "kind": "colloquial"}
+{"term": "拍片", "expansions": ["X光检查", "X线摄片", "影像学检查"], "weight": 0.9, "kind": "colloquial"}
+{"term": "冰敷", "expansions": ["冷敷", "局部冷疗", "冰袋外敷"], "weight": 0.85, "kind": "synonym"}
+{"term": "热敷", "expansions": ["温热敷", "热毛巾外敷", "局部热疗"], "weight": 0.8, "kind": "synonym"}
+{"term": "恢复训练", "expansions": ["康复训练", "伤后复健", "功能锻炼"], "weight": 0.88, "kind": "synonym"}
+{"term": "转诊单", "expansions": ["转诊证明", "外诊单", "校外就诊转诊单"], "weight": 0.85, "kind": "colloquial"}
+{"term": "医保报销", "expansions": ["大学生医保结算", "门诊统筹报销", "医疗费用报销"], "weight": 0.9, "kind": "synonym"}
+{"term": "学平险", "expansions": ["学生平安保险", "校园意外险", "学生综合保险"], "weight": 0.8, "kind": "colloquial"}
+{"term": "刷医保", "expansions": ["医保结算", "医保电子凭证结算", "医保卡直接结算"], "weight": 0.8, "kind": "colloquial"}
+{"term": "二次崴脚", "expansions": ["习惯性崴脚", "慢性踝关节不稳", "反复踝扭伤"], "weight": 0.82, "kind": "colloquial"}
+{"term": "8字包扎", "expansions": ["弹性绷带加压包扎", "八字缠绕法", "踝部加压固定"], "weight": 0.78, "kind": "synonym"}
+{"term": "POLICE原则", "expansions": ["保护适度负荷冰敷加压抬高", "Protection Optimal Loading Ice Compression Elevation", "现代踝扭伤处理原则"], "weight": 0.75, "kind": "bilingual"}
+{"term": "异地备案", "expansions": ["异地就医备案", "外地就医备案", "跨省跨市就医备案"], "weight": 0.72, "kind": "synonym"}
+{"term": "拍子", "expansions": ["羽毛球拍", "球拍"], "weight": 0.9, "kind": "colloquial"}
+{"term": "3U/4U", "expansions": ["羽毛球拍重量规格", "3U约85-89克", "4U约80-84克"], "weight": 0.88, "kind": "synonym"}
+{"term": "拉多少磅", "expansions": ["拉线磅数", "球线张力"], "weight": 0.85, "kind": "colloquial"}
+{"term": "把胶", "expansions": ["手胶", "吸汗带"], "weight": 0.86, "kind": "colloquial"}
+{"term": "吸汗带", "expansions": ["手胶", "毛巾胶"], "weight": 0.8, "kind": "synonym"}
+{"term": "超市拍/成品拍", "expansions": ["预穿线羽毛球拍", "低价成品拍"], "weight": 0.86, "kind": "colloquial"}
+{"term": "全碳拍", "expansions": ["全碳素羽毛球拍", "全碳素空拍"], "weight": 0.86, "kind": "synonym"}
+{"term": "半碳/碳素复合", "expansions": ["半碳素羽毛球拍", "非全碳球拍"], "weight": 0.84, "kind": "synonym"}
+{"term": "穿线", "expansions": ["拉线", "球拍穿线"], "weight": 0.82, "kind": "synonym"}
+{"term": "掉磅", "expansions": ["球线张力下降", "线床变松"], "weight": 0.82, "kind": "colloquial"}
+{"term": "崩线", "expansions": ["羽毛球线断裂", "断线"], "weight": 0.82, "kind": "colloquial"}
+{"term": "拉后场", "expansions": ["后场高远球", "高远球"], "weight": 0.78, "kind": "colloquial"}
+{"term": "公体课", "expansions": ["大学公共体育课", "体育课"], "weight": 0.82, "kind": "colloquial"}
+{"term": "羽协", "expansions": ["羽毛球协会", "羽毛球社团"], "weight": 0.82, "kind": "colloquial"}
+{"term": "闲鱼拍", "expansions": ["二手羽毛球拍"], "weight": 0.76, "kind": "colloquial"}
+{"term": "校园卡", "expansions": ["运营商校园手机卡", "新生电话卡", "校园套餐卡"], "weight": 0.95, "kind": "synonym"}
+{"term": "办卡", "expansions": ["校园卡办理", "开卡", "新办手机卡"], "weight": 0.9, "kind": "synonym"}
+{"term": "拉新", "expansions": ["用户拉新", "获客", "引流新增"], "weight": 0.9, "kind": "synonym"}
+{"term": "分佣", "expansions": ["佣金", "提成", "返佣"], "weight": 0.95, "kind": "synonym"}
+{"term": "客单价", "expansions": ["单客成交金额", "平均订单金额"], "weight": 0.85, "kind": "synonym"}
+{"term": "私域", "expansions": ["微信好友与社群", "朋友圈私域流量"], "weight": 0.8, "kind": "colloquial"}
+{"term": "地推", "expansions": ["线下摆摊推广", "扫楼扫寝"], "weight": 0.85, "kind": "colloquial"}
+{"term": "扫楼", "expansions": ["宿舍逐间推广", "扫寝室发传单"], "weight": 0.85, "kind": "colloquial"}
+{"term": "割韭菜", "expansions": ["被套路", "被坑钱", "收割新生"], "weight": 0.9, "kind": "colloquial"}
+{"term": "跑路", "expansions": ["机构失联", "关门倒闭", "卷款跑路"], "weight": 0.85, "kind": "colloquial"}
+{"term": "押金", "expansions": ["代理保证金", "代理费", "加盟费"], "weight": 0.8, "kind": "synonym"}
+{"term": "转介绍", "expansions": ["老带新", "裂变拉新", "熟人推荐"], "weight": 0.85, "kind": "synonym"}
+{"term": "CPS", "expansions": ["按成交付费", "佣金分成模式", "效果付费"], "weight": 0.8, "kind": "bilingual"}
+{"term": "KPI", "expansions": ["业绩指标", "考核指标"], "weight": 0.75, "kind": "bilingual"}
+{"term": "新生季", "expansions": ["开学季", "迎新季", "秋季开学"], "weight": 0.8, "kind": "colloquial"}
+{"term": "校园区", "expansions": ["B站校园区", "校园内容分区"], "weight": 0.9, "kind": "synonym"}
+{"term": "完播率", "expansions": ["完整播放率", "视频完播比例"], "weight": 0.92, "kind": "synonym"}
+{"term": "黄金三秒", "expansions": ["前3秒钩子", "开头留存"], "weight": 0.88, "kind": "colloquial"}
+{"term": "起号", "expansions": ["新账号冷启动", "账号起步"], "weight": 0.86, "kind": "colloquial"}
+{"term": "流水账", "expansions": ["无主线日常记录", "低信息密度Vlog"], "weight": 0.9, "kind": "colloquial"}
+{"term": "气口", "expansions": ["口播停顿", "语气间隙"], "weight": 0.8, "kind": "colloquial"}
+{"term": "B-roll", "expansions": ["空镜素材", "辅助画面"], "weight": 0.82, "kind": "bilingual"}
+{"term": "A-roll", "expansions": ["主线口播", "主叙事画面"], "weight": 0.78, "kind": "bilingual"}
+{"term": "恰饭", "expansions": ["接商单", "商业推广"], "weight": 0.9, "kind": "colloquial"}
+{"term": "充电", "expansions": ["B站充电计划", "粉丝付费支持"], "weight": 0.85, "kind": "synonym"}
+{"term": "激励", "expansions": ["创作激励计划", "平台播放分成"], "weight": 0.86, "kind": "synonym"}
+{"term": "报备", "expansions": ["商业推广报备", "平台商单备案"], "weight": 0.76, "kind": "synonym"}
+{"term": "选题库", "expansions": ["内容选题池", "灵感素材库"], "weight": 0.84, "kind": "synonym"}
+{"term": "三连", "expansions": ["点赞投币收藏", "互动三件套"], "weight": 0.88, "kind": "colloquial"}
+{"term": "点菜", "expansions": ["评论区点题", "观众指定选题"], "weight": 0.74, "kind": "colloquial"}
+{"term": "校代", "expansions": ["校园代理", "校园大使"], "weight": 0.95, "kind": "colloquial"}
+{"term": "校园大使", "expansions": ["校园代理", "品牌校园推广负责人"], "weight": 0.9, "kind": "synonym"}
+{"term": "押金盘", "expansions": ["押金骗局", "以保证金为名的兼职诈骗"], "weight": 0.88, "kind": "colloquial"}
+{"term": "代理费", "expansions": ["加盟费", "入会费", "授权费", "门槛费"], "weight": 0.9, "kind": "synonym"}
+{"term": "授权书", "expansions": ["代理授权书", "官方授权函", "品牌授权证明"], "weight": 0.9, "kind": "synonym"}
+{"term": "刷单话术", "expansions": ["刷单返利", "垫付做任务", "做单返佣"], "weight": 0.86, "kind": "colloquial"}
+{"term": "拉人头", "expansions": ["发展下线", "拉新返佣", "人头费", "传销式裂变"], "weight": 0.92, "kind": "colloquial"}
+{"term": "先囤货", "expansions": ["压货", "囤货模式", "先拿货后结算"], "weight": 0.85, "kind": "colloquial"}
+{"term": "日入300", "expansions": ["高薪兼职", "轻松日结", "低门槛高回报招聘话术"], "weight": 0.82, "kind": "colloquial"}
+{"term": "日结", "expansions": ["当日结算", "当晚结佣", "次日到账"], "weight": 0.8, "kind": "colloquial"}
+{"term": "空壳公司", "expansions": ["皮包公司", "壳公司", "无实际经营主体"], "weight": 0.85, "kind": "colloquial"}
+{"term": "割韭菜", "expansions": ["收割学生", "层层收费", "骗取押金代理费"], "weight": 0.78, "kind": "hypernym"}
+{"term": "跑路", "expansions": ["失联", "卷款潜逃", "解散群聊"], "weight": 0.8, "kind": "colloquial"}
+{"term": "Campus Ambassador", "expansions": ["校园大使", "校园代理", "校代"], "weight": 0.88, "kind": "bilingual"}
+{"term": "传销", "expansions": ["拉人头计酬", "层级返利", "发展下线"], "weight": 0.9, "kind": "hypernym"}
+{"term": "起号", "expansions": ["新账号冷启动", "从零运营账号"], "weight": 0.95, "kind": "colloquial"}
+{"term": "学生号", "expansions": ["校园账号", "大学生博主账号"], "weight": 0.93, "kind": "colloquial"}
+{"term": "人设", "expansions": ["账号定位", "个人IP形象"], "weight": 0.9, "kind": "synonym"}
+{"term": "垂直度", "expansions": ["内容聚焦度", "账号标签一致性"], "weight": 0.92, "kind": "synonym"}
+{"term": "封面标题", "expansions": ["笔记首图与标题", "点击钩子"], "weight": 0.88, "kind": "synonym"}
+{"term": "首篇笔记", "expansions": ["第一篇发布内容", "起号首帖"], "weight": 0.9, "kind": "synonym"}
+{"term": "流量池", "expansions": ["平台推荐流量层级", "初始曝光池"], "weight": 0.9, "kind": "synonym"}
+{"term": "小眼睛", "expansions": ["笔记浏览量", "阅读数"], "weight": 0.95, "kind": "colloquial"}
+{"term": "赞藏", "expansions": ["点赞与收藏", "互动数据"], "weight": 0.93, "kind": "colloquial"}
+{"term": "爆文", "expansions": ["高互动笔记", "爆款内容"], "weight": 0.88, "kind": "colloquial"}
+{"term": "掉马", "expansions": ["暴露真实身份", "隐私泄露"], "weight": 0.86, "kind": "colloquial"}
+{"term": "避雷", "expansions": ["避坑指南", "踩坑提醒"], "weight": 0.9, "kind": "colloquial"}
+{"term": "抄作业", "expansions": ["参考模板", "复用范例"], "weight": 0.85, "kind": "colloquial"}
+{"term": "养号", "expansions": ["账号活跃度维护", "账号标签培育"], "weight": 0.8, "kind": "colloquial"}
+{"term": "Plog", "expansions": ["图片日志", "图文日常记录"], "weight": 0.78, "kind": "bilingual"}
+{"term": "约拍", "expansions": ["校园约拍", "人像写真拍摄", "预约摄影师拍照"], "weight": 0.95, "kind": "colloquial"}
+{"term": "放鸽子", "expansions": ["爽约", "临时取消拍摄"], "weight": 0.92, "kind": "colloquial"}
+{"term": "被鸽", "expansions": ["被爽约", "被临时取消拍摄"], "weight": 0.9, "kind": "colloquial"}
+{"term": "互勉", "expansions": ["互免约拍", "免费合作拍摄", "交换作品约拍"], "weight": 0.88, "kind": "colloquial"}
+{"term": "档期", "expansions": ["可预约拍摄时段", "拍摄排期"], "weight": 0.9, "kind": "synonym"}
+{"term": "锁档", "expansions": ["保留档期", "确认预约时段"], "weight": 0.87, "kind": "colloquial"}
+{"term": "定金", "expansions": ["履约定金", "预订保证金"], "weight": 0.93, "kind": "synonym"}
+{"term": "订金", "expansions": ["预付款", "意向金（不适用定金罚则）"], "weight": 0.9, "kind": "synonym"}
+{"term": "尾款", "expansions": ["拍摄尾款", "剩余服务费"], "weight": 0.88, "kind": "synonym"}
+{"term": "精修", "expansions": ["精细修图", "成片精修"], "weight": 0.92, "kind": "synonym"}
+{"term": "底片", "expansions": ["原始照片", "未修原片"], "weight": 0.9, "kind": "synonym"}
+{"term": "加片", "expansions": ["加精修", "额外购买精修张数"], "weight": 0.86, "kind": "colloquial"}
+{"term": "妆造", "expansions": ["妆容造型", "化妆与发型造型"], "weight": 0.9, "kind": "synonym"}
+{"term": "客片", "expansions": ["客户样片", "真实客照"], "weight": 0.85, "kind": "colloquial"}
+{"term": "返图", "expansions": ["交付成片", "交片"], "weight": 0.86, "kind": "colloquial"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.9, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程"], "weight": 0.88, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报"], "weight": 0.85, "kind": "bilingual"}
+{"term": "家教", "expansions": ["一对一辅导", "上门辅导", "课外辅导"], "weight": 0.92, "kind": "synonym"}
+{"term": "中介", "expansions": ["家教中介", "派单机构", "信息中介"], "weight": 0.9, "kind": "synonym"}
+{"term": "信息费", "expansions": ["建档费", "中介服务费", "保证金"], "weight": 0.87, "kind": "synonym"}
+{"term": "抽成", "expansions": ["佣金", "平台服务费", "分成"], "weight": 0.86, "kind": "synonym"}
+{"term": "跑路", "expansions": ["卷款失联", "机构倒闭", "负责人失联"], "weight": 0.9, "kind": "colloquial"}
+{"term": "押课酬", "expansions": ["课时费延付", "月结拖欠", "工资压一个月"], "weight": 0.84, "kind": "colloquial"}
+{"term": "试讲", "expansions": ["试课", "免费试听", "试听课"], "weight": 0.88, "kind": "synonym"}
+{"term": "直客", "expansions": ["家长直单", "一手家长", "直接客户"], "weight": 0.82, "kind": "colloquial"}
+{"term": "排课", "expansions": ["派单", "课时安排", "课表安排"], "weight": 0.85, "kind": "synonym"}
+{"term": "白嫖", "expansions": ["免费劳动", "不给钱", "无偿试课"], "weight": 0.86, "kind": "colloquial"}
+{"term": "结课", "expansions": ["结算课时费", "结账", "课时费清算"], "weight": 0.83, "kind": "synonym"}
+{"term": "卷", "expansions": ["内卷", "竞争激烈", "抢单"], "weight": 0.8, "kind": "colloquial"}
+{"term": "接广", "expansions": ["接广告", "商单合作", "品牌合作"], "weight": 0.95, "kind": "colloquial"}
+{"term": "恰饭", "expansions": ["接广告", "商业推广", "带货合作"], "weight": 0.9, "kind": "colloquial"}
+{"term": "蒲公英", "expansions": ["小红书官方商单平台", "小红书蒲公英平台"], "weight": 0.9, "kind": "synonym"}
+{"term": "花火", "expansions": ["B站官方商单平台", "哔哩哔哩花火平台"], "weight": 0.9, "kind": "synonym"}
+{"term": "星图", "expansions": ["抖音官方商单平台", "巨量星图"], "weight": 0.85, "kind": "synonym"}
+{"term": "私单", "expansions": ["私下直联合作", "非平台商单", "品牌直联"], "weight": 0.95, "kind": "colloquial"}
+{"term": "置换", "expansions": ["产品置换", "以物换广", "免费合作"], "weight": 0.9, "kind": "colloquial"}
+{"term": "报备", "expansions": ["商单报备", "官方走单", "合规报备"], "weight": 0.88, "kind": "colloquial"}
+{"term": "拖款", "expansions": ["拖欠尾款", "账期违约", "逾期未结"], "weight": 0.88, "kind": "synonym"}
+{"term": "跑单", "expansions": ["甲方失联", "拒付尾款", "合作违约"], "weight": 0.9, "kind": "colloquial"}
+{"term": "单粉报价", "expansions": ["粉丝单价", "CPM参考价", "单粉成本"], "weight": 0.85, "kind": "synonym"}
+{"term": "白嫖", "expansions": ["零付费合作", "免费置换", "无偿推广"], "weight": 0.88, "kind": "colloquial"}
+{"term": "刷量", "expansions": ["数据造假", "异常流量", "买粉买赞"], "weight": 0.88, "kind": "colloquial"}
+{"term": "验资", "expansions": ["主体资质核验", "营业执照核查", "甲方背景调查"], "weight": 0.82, "kind": "synonym"}
+{"term": "对公", "expansions": ["对公账户转账", "企业账户付款", "公对公结算"], "weight": 0.85, "kind": "bilingual"}
+{"term": "家教单", "expansions": ["家教生源", "家教兼职订单", "私教课源"], "weight": 0.88, "kind": "colloquial"}
+{"term": "找生源", "expansions": ["家教获客", "招生", "寻找学员"], "weight": 0.86, "kind": "colloquial"}
+{"term": "试听", "expansions": ["试听课", "体验课", "免费诊断课"], "weight": 0.92, "kind": "synonym"}
+{"term": "试听转化", "expansions": ["试听成单", "体验课成交", "试听后报名"], "weight": 0.86, "kind": "synonym"}
+{"term": "转介绍", "expansions": ["口碑推荐", "老带新", "家长推荐"], "weight": 0.92, "kind": "synonym"}
+{"term": "老带新", "expansions": ["转介绍", "口碑转介绍", "推荐返赠"], "weight": 0.88, "kind": "colloquial"}
+{"term": "返赠", "expansions": ["转介绍奖励", "课时赠送", "学费减免"], "weight": 0.82, "kind": "colloquial"}
+{"term": "课时费", "expansions": ["家教时薪", "课酬", "课时单价"], "weight": 0.92, "kind": "synonym"}
+{"term": "课包", "expansions": ["课时包", "阶段课包", "预付费套餐"], "weight": 0.88, "kind": "synonym"}
+{"term": "学情反馈", "expansions": ["课后反馈", "学习报告", "家长反馈"], "weight": 0.9, "kind": "synonym"}
+{"term": "宝妈群", "expansions": ["小区家长群", "社区微信群", "家长互助群"], "weight": 0.8, "kind": "colloquial"}
+{"term": "白嫖", "expansions": ["免费试听不成交", "蹭课", "无限免费答疑"], "weight": 0.85, "kind": "colloquial"}
+{"term": "被鸽", "expansions": ["家长爽约", "临时取消课程", "放鸽子"], "weight": 0.8, "kind": "colloquial"}
+{"term": "1v1", "expansions": ["一对一辅导", "individual tutoring", "单人私教"], "weight": 0.9, "kind": "bilingual"}
+{"term": "地推", "expansions": ["线下推广", "社区宣传", "摆摊宣传"], "weight": 0.84, "kind": "colloquial"}
+{"term": "约拍", "expansions": ["人像约拍", "写真拍摄", "约摄影师拍照"], "weight": 0.95, "kind": "colloquial"}
+{"term": "出片", "expansions": ["成片交付", "交片", "拿到照片"], "weight": 0.9, "kind": "colloquial"}
+{"term": "拖片", "expansions": ["交付逾期", "交片拖延", "迟迟不交片"], "weight": 0.9, "kind": "colloquial"}
+{"term": "精修", "expansions": ["修图", "后期处理", "精修片"], "weight": 0.9, "kind": "synonym"}
+{"term": "底片", "expansions": ["原片", "RAW 文件", "未修图"], "weight": 0.85, "kind": "synonym"}
+{"term": "全送", "expansions": ["底片全送", "原片全给", "不删片"], "weight": 0.8, "kind": "colloquial"}
+{"term": "返修", "expansions": ["修图修改轮次", "二次修图", "改图"], "weight": 0.85, "kind": "synonym"}
+{"term": "尾款", "expansions": ["剩余款项", "交片款", "后期付款"], "weight": 0.85, "kind": "synonym"}
+{"term": "定金", "expansions": ["预付款", "锁档金", "订金"], "weight": 0.85, "kind": "synonym"}
+{"term": "客片", "expansions": ["客户样片", "真实客照", "作品集案例"], "weight": 0.8, "kind": "colloquial"}
+{"term": "样片", "expansions": ["模特展示片", "宣传图", "官方样张"], "weight": 0.75, "kind": "synonym"}
+{"term": "肖像权", "expansions": ["肖像使用权", "肖像授权", "image rights"], "weight": 0.85, "kind": "bilingual"}
+{"term": "加修", "expansions": ["增加精修张数", "超张收费", "额外修图"], "weight": 0.8, "kind": "colloquial"}
+{"term": "白菜价套餐", "expansions": ["低价引流套餐", "9.9 写真", "特价约拍"], "weight": 0.75, "kind": "colloquial"}
+{"term": "被鸽", "expansions": ["失约", "爽约", "临时放鸽子"], "weight": 0.8, "kind": "colloquial"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.95, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程"], "weight": 0.9, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报"], "weight": 0.9, "kind": "bilingual"}
+{"term": "ddl", "expansions": ["截止日期", "作业截止时间"], "weight": 0.95, "kind": "bilingual"}
+{"term": "绩点", "expansions": ["GPA", "平均学分绩点"], "weight": 0.95, "kind": "synonym"}
+{"term": "挂科", "expansions": ["不及格", "补考重修"], "weight": 0.9, "kind": "colloquial"}
+{"term": "爆金币", "expansions": ["赚钱", "兼职收入"], "weight": 0.75, "kind": "colloquial"}
+{"term": "回本", "expansions": ["收回成本", "回血"], "weight": 0.9, "kind": "synonym"}
+{"term": "起号", "expansions": ["新账号冷启动", "做自媒体账号"], "weight": 0.85, "kind": "colloquial"}
+{"term": "约拍", "expansions": ["人像摄影约拍", "校园写真"], "weight": 0.9, "kind": "colloquial"}
+{"term": "家教", "expansions": ["家庭教师", "课外辅导"], "weight": 0.9, "kind": "synonym"}
+{"term": "代理", "expansions": ["校园代理", "分销代理"], "weight": 0.85, "kind": "colloquial"}
+{"term": "社恐", "expansions": ["社交焦虑", "内向型学生"], "weight": 0.85, "kind": "colloquial"}
+{"term": "割韭菜", "expansions": ["收智商税", "被虚假暴利项目坑钱"], "weight": 0.85, "kind": "colloquial"}
+{"term": "轻创业", "expansions": ["低成本创业", "小本试水"], "weight": 0.85, "kind": "synonym"}
+{"term": "报喜不报忧", "expansions": ["只报好消息", "隐瞒坏消息", "善意隐瞒"], "weight": 0.92, "kind": "synonym"}
+{"term": "先扛", "expansions": ["自行消化", "暂时隐瞒", "延迟告知"], "weight": 0.86, "kind": "colloquial"}
+{"term": "爆雷", "expansions": ["危机爆发", "事情捂不住", "风险暴露"], "weight": 0.86, "kind": "colloquial"}
+{"term": "寄了", "expansions": ["完蛋了", "情况很糟", "撑不住了"], "weight": 0.8, "kind": "colloquial"}
+{"term": "挂科", "expansions": ["考试不及格", "课程未通过"], "weight": 0.96, "kind": "colloquial"}
+{"term": "补考", "expansions": ["不及格重考", "课程补考"], "weight": 0.9, "kind": "synonym"}
+{"term": "重修", "expansions": ["课程重读", "重新修读"], "weight": 0.9, "kind": "synonym"}
+{"term": "延毕", "expansions": ["延期毕业"], "weight": 0.95, "kind": "colloquial"}
+{"term": "绩点", "expansions": ["平均学分绩点", "GPA"], "weight": 0.92, "kind": "bilingual"}
+{"term": "导员", "expansions": ["辅导员"], "weight": 0.95, "kind": "colloquial"}
+{"term": "心理中心", "expansions": ["学校心理咨询中心", "校心理咨询室"], "weight": 0.86, "kind": "colloquial"}
+{"term": "校医院", "expansions": ["校属医院", "校内医疗点"], "weight": 0.82, "kind": "colloquial"}
+{"term": "兜底", "expansions": ["最坏情况预案", "保底方案"], "weight": 0.82, "kind": "colloquial"}
+{"term": "择机坦白", "expansions": ["延迟告知", "找合适时机说明"], "weight": 0.88, "kind": "synonym"}
+{"term": "摇人", "expansions": ["找同学帮忙", "向老师求助", "寻求支援"], "weight": 0.76, "kind": "colloquial"}
+{"term": "爆金币", "expansions": ["向父母要生活费", "从家里获得生活费或经济支持"], "weight": 0.78, "kind": "colloquial"}
+{"term": "粮饷", "expansions": ["生活费", "每月生活开销"], "weight": 0.72, "kind": "colloquial"}
+{"term": "吃土", "expansions": ["生活费不足", "月末缺钱或超支"], "weight": 0.85, "kind": "colloquial"}
+{"term": "月光", "expansions": ["月底生活费花光", "月度超支"], "weight": 0.82, "kind": "colloquial"}
+{"term": "开口羞耻", "expansions": ["要钱羞耻感", "向父母要生活费的不好意思"], "weight": 0.8, "kind": "colloquial"}
+{"term": "报备", "expansions": ["提前沟通", "同步预算和支出计划"], "weight": 0.75, "kind": "synonym"}
+{"term": "预算表", "expansions": ["月度收支预算表", "生活费预算表"], "weight": 0.9, "kind": "synonym"}
+{"term": "刚需", "expansions": ["必要支出", "固定生活开销"], "weight": 0.8, "kind": "colloquial"}
+{"term": "弹性支出", "expansions": ["可选消费", "社交娱乐支出"], "weight": 0.8, "kind": "synonym"}
+{"term": "大件", "expansions": ["一次性大额支出", "耐用品或大额开销"], "weight": 0.78, "kind": "colloquial"}
+{"term": "勤工岗", "expansions": ["校内勤工助学岗位", "勤工俭学"], "weight": 0.82, "kind": "colloquial"}
+{"term": "奖助", "expansions": ["奖学金", "助学金"], "weight": 0.85, "kind": "hypernym"}
+{"term": "花呗套现", "expansions": ["信用消费套现", "超前消费或违规套现"], "weight": 0.8, "kind": "colloquial"}
+{"term": "AA", "expansions": ["均摊费用", "各付各的"], "weight": 0.9, "kind": "bilingual"}
+{"term": "allowance", "expansions": ["生活费", "月度零花钱"], "weight": 0.9, "kind": "bilingual"}
+{"term": "爸妈", "expansions": ["父母", "家长"], "weight": 0.95, "kind": "colloquial"}
+{"term": "转系", "expansions": ["转专业", "转专业申请"], "weight": 0.9, "kind": "synonym"}
+{"term": "换赛道", "expansions": ["跨专业发展", "转换升学或职业方向"], "weight": 0.9, "kind": "colloquial"}
+{"term": "非暴沟通", "expansions": ["非暴力沟通", "NVC"], "weight": 0.88, "kind": "colloquial"}
+{"term": "破防", "expansions": ["情绪崩溃", "被戳中痛点", "绷不住"], "weight": 0.82, "kind": "colloquial"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.9, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程"], "weight": 0.88, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报"], "weight": 0.92, "kind": "bilingual"}
+{"term": "绩点", "expansions": ["GPA", "平均学分绩点"], "weight": 0.95, "kind": "synonym"}
+{"term": "保研", "expansions": ["推荐免试研究生"], "weight": 0.92, "kind": "colloquial"}
+{"term": "蹭课", "expansions": ["旁听", "试听体验"], "weight": 0.86, "kind": "colloquial"}
+{"term": "画大饼", "expansions": ["空头承诺", "不切实际规划"], "weight": 0.8, "kind": "colloquial"}
+{"term": "沉没成本", "expansions": ["已投入的时间精力和学费", "历史投入"], "weight": 0.84, "kind": "hypernym"}
+{"term": "辅导员", "expansions": ["思政辅导员", "学院辅导员"], "weight": 0.85, "kind": "synonym"}
+{"term": "教务处", "expansions": ["教务管理部门", "教务办"], "weight": 0.82, "kind": "synonym"}
+{"term": "上岸", "expansions": ["考公考编成功录用", "考研成功录取"], "weight": 0.92, "kind": "colloquial"}
+{"term": "编制", "expansions": ["公务员编制", "事业编制", "体制内岗位"], "weight": 0.9, "kind": "synonym"}
+{"term": "铁饭碗", "expansions": ["公务员", "事业单位等稳定岗位"], "weight": 0.86, "kind": "colloquial"}
+{"term": "考公", "expansions": ["国家公务员考试", "省公务员考试", "公务员录用考试"], "weight": 0.96, "kind": "synonym"}
+{"term": "考编", "expansions": ["事业单位公开招聘考试", "教师编制考试", "事业编制考试"], "weight": 0.95, "kind": "synonym"}
+{"term": "选调", "expansions": ["选调生考试", "定向选调"], "weight": 0.85, "kind": "synonym"}
+{"term": "二战", "expansions": ["第二次考研", "考研二战"], "weight": 0.9, "kind": "colloquial"}
+{"term": "秋招", "expansions": ["秋季校园招聘"], "weight": 0.92, "kind": "synonym"}
+{"term": "春招", "expansions": ["春季校园招聘"], "weight": 0.88, "kind": "synonym"}
+{"term": "大厂", "expansions": ["头部互联网公司", "大型科技企业"], "weight": 0.86, "kind": "colloquial"}
+{"term": "啃老", "expansions": ["毕业后经济依赖父母", "不就业靠家庭供养"], "weight": 0.86, "kind": "colloquial"}
+{"term": "体制内", "expansions": ["公务员系统", "事业单位", "国有企业等稳定单位"], "weight": 0.9, "kind": "hypernym"}
+{"term": "家里没矿", "expansions": ["家庭经济条件一般", "家庭资源有限"], "weight": 0.84, "kind": "colloquial"}
+{"term": "Gap", "expansions": ["间隔年", "毕业空窗期", "待业过渡期"], "weight": 0.82, "kind": "bilingual"}
+{"term": "自由职业", "expansions": ["freelance", "灵活就业", "自雇职业"], "weight": 0.88, "kind": "bilingual"}
+{"term": "挂科", "expansions": ["课程不及格", "考试未通过", "未取得课程学分"], "weight": 0.98, "kind": "colloquial"}
+{"term": "绩点 / GPA", "expansions": ["平均学分绩点", "学业成绩评价指标"], "weight": 0.95, "kind": "bilingual"}
+{"term": "预警", "expansions": ["学业预警", "学业警示"], "weight": 0.92, "kind": "colloquial"}
+{"term": "退学预警", "expansions": ["退学警示", "退学处理预警"], "weight": 0.9, "kind": "synonym"}
+{"term": "重修", "expansions": ["不及格课程重修", "重新修读课程"], "weight": 0.94, "kind": "synonym"}
+{"term": "补考", "expansions": ["不及格课程补考", "开学初补考"], "weight": 0.93, "kind": "synonym"}
+{"term": "教务", "expansions": ["教务处", "教务系统"], "weight": 0.88, "kind": "colloquial"}
+{"term": "辅导员", "expansions": ["年级辅导员", "思想政治辅导员"], "weight": 0.9, "kind": "synonym"}
+{"term": "培养方案", "expansions": ["专业人才培养方案", "毕业学分要求"], "weight": 0.9, "kind": "synonym"}
+{"term": "学分", "expansions": ["课程学分", "毕业总学分"], "weight": 0.92, "kind": "synonym"}
+{"term": "先给方案", "expansions": ["补救方案前置", "先方案后报忧"], "weight": 0.9, "kind": "colloquial"}
+{"term": "视频通话", "expansions": ["微信视频", "线上家庭沟通"], "weight": 0.87, "kind": "synonym"}
+{"term": "坦白局", "expansions": ["向父母如实说明学业情况", "家庭学业沟通"], "weight": 0.85, "kind": "colloquial"}
+{"term": "高数", "expansions": ["高等数学", "微积分课程"], "weight": 0.95, "kind": "colloquial"}
+{"term": "平时分", "expansions": ["课程平时成绩", "过程性考核成绩"], "weight": 0.9, "kind": "colloquial"}
+{"term": "月底吃土", "expansions": ["生活费见底", "超支预警"], "weight": 0.9, "kind": "colloquial"}
+{"term": "吃土", "expansions": ["生活费不足", "压缩非必要开支"], "weight": 0.89, "kind": "colloquial"}
+{"term": "月光", "expansions": ["月度生活费花光", "无结余"], "weight": 0.88, "kind": "colloquial"}
+{"term": "记账", "expansions": ["收支记录", "消费追踪"], "weight": 0.94, "kind": "synonym"}
+{"term": "超支", "expansions": ["预算透支", "支出超过定额"], "weight": 0.95, "kind": "synonym"}
+{"term": "救急金", "expansions": ["应急备用金", "突发支出储备"], "weight": 0.9, "kind": "colloquial"}
+{"term": "学期制", "expansions": ["按学期发放生活费", "一次性拨款"], "weight": 0.86, "kind": "colloquial"}
+{"term": "周薪", "expansions": ["按周发放生活费", "周度定额"], "weight": 0.82, "kind": "colloquial"}
+{"term": "查账", "expansions": ["生活费使用核查", "亲子对账"], "weight": 0.83, "kind": "colloquial"}
+{"term": "剁手", "expansions": ["冲动消费", "非必要网购"], "weight": 0.87, "kind": "colloquial"}
+{"term": "奶茶自由", "expansions": ["非必要消费", "弹性支出"], "weight": 0.8, "kind": "colloquial"}
+{"term": "AA", "expansions": ["均摊费用", "各付各的"], "weight": 0.91, "kind": "bilingual"}
+{"term": "校园卡", "expansions": ["一卡通", "饭卡"], "weight": 0.94, "kind": "synonym"}
+{"term": "allowance", "expansions": ["生活费", "零花钱"], "weight": 0.9, "kind": "bilingual"}
+{"term": "budget", "expansions": ["家庭预算", "月度预算"], "weight": 0.88, "kind": "bilingual"}
+{"term": "查岗", "expansions": ["查定位", "查手机", "查社交账号"], "weight": 0.95, "kind": "colloquial"}
+{"term": "共享位置", "expansions": ["实时定位共享", "位置共享", "GPS定位共享"], "weight": 0.95, "kind": "synonym"}
+{"term": "报平安", "expansions": ["安全报备", "到达报备", "定时打卡报备"], "weight": 0.9, "kind": "synonym"}
+{"term": "家庭群", "expansions": ["家族微信群", "相亲相爱一家人群", "家长群"], "weight": 0.9, "kind": "colloquial"}
+{"term": "查手机", "expansions": ["翻手机", "查聊天记录", "查看手机内容"], "weight": 0.92, "kind": "colloquial"}
+{"term": "小号", "expansions": ["备用社交账号", "私密账号", "匿名账号"], "weight": 0.88, "kind": "colloquial"}
+{"term": "断联", "expansions": ["失联", "不回消息", "联系不上"], "weight": 0.9, "kind": "colloquial"}
+{"term": "门禁", "expansions": ["宿舍关门时间", "查寝时间", "晚归截止时间"], "weight": 0.85, "kind": "colloquial"}
+{"term": "定位", "expansions": ["GPS位置", "位置信息", "实时位置"], "weight": 0.9, "kind": "hypernym"}
+{"term": "放权", "expansions": ["逐步放权", "边界松绑", "信任授权"], "weight": 0.85, "kind": "synonym"}
+{"term": "隐私边界", "expansions": ["个人边界", "隐私底线", "个人信息边界"], "weight": 0.92, "kind": "synonym"}
+{"term": "信任账户", "expansions": ["信任储蓄", "信任额度", "亲子信任存款"], "weight": 0.8, "kind": "bilingual"}
+{"term": "例外条款", "expansions": ["紧急约定", "触发条件", "失联升级规则"], "weight": 0.88, "kind": "synonym"}
+{"term": "导员", "expansions": ["辅导员", "思政辅导员", "学院辅导员"], "weight": 0.9, "kind": "colloquial"}
+{"term": "夺命连环call", "expansions": ["连续电话轰炸", "反复视频查岗", "高频催促联系"], "weight": 0.82, "kind": "colloquial"}
+{"term": "催婚", "expansions": ["催恋爱", "催结婚", "催找对象"], "weight": 0.9, "kind": "colloquial"}
+{"term": "催编", "expansions": ["催考编", "催考公", "催考事业单位"], "weight": 0.88, "kind": "colloquial"}
+{"term": "铁饭碗", "expansions": ["编制", "体制内工作", "稳定工作"], "weight": 0.85, "kind": "synonym"}
+{"term": "上岸", "expansions": ["考公考编成功", "考研成功", "拿到offer"], "weight": 0.8, "kind": "colloquial"}
+{"term": "考公", "expansions": ["公务员考试", "国考", "省考"], "weight": 0.9, "kind": "synonym"}
+{"term": "考编", "expansions": ["事业单位考试", "教师编制考试"], "weight": 0.9, "kind": "synonym"}
+{"term": "相亲局", "expansions": ["相亲", "介绍对象", "见面饭局"], "weight": 0.85, "kind": "colloquial"}
+{"term": "加微信", "expansions": ["交换联系方式", "介绍对象起步"], "weight": 0.75, "kind": "colloquial"}
+{"term": "处对象", "expansions": ["谈恋爱", "交男女朋友"], "weight": 0.88, "kind": "colloquial"}
+{"term": "有情况", "expansions": ["有恋爱对象", "有暧昧进展"], "weight": 0.8, "kind": "colloquial"}
+{"term": "单身狗", "expansions": ["单身大学生", "暂无恋爱对象"], "weight": 0.8, "kind": "colloquial"}
+{"term": "打岔", "expansions": ["转移话题", "岔开话题", "接话拆招"], "weight": 0.86, "kind": "synonym"}
+{"term": "溜了", "expansions": ["离场", "撤退", "先走一步"], "weight": 0.85, "kind": "colloquial"}
+{"term": "饭桌拷问", "expansions": ["亲戚追问", "饭桌盘问", "春节饭桌审问"], "weight": 0.86, "kind": "colloquial"}
+{"term": "已读乱回", "expansions": ["抓错重点式回应", "用玩笑回避问题"], "weight": 0.75, "kind": "colloquial"}
+{"term": "伸手要钱", "expansions": ["全额依赖父母生活费", "向家里要生活费"], "weight": 0.9, "kind": "colloquial"}
+{"term": "生活费", "expansions": ["月度生活费", "家庭生活补贴"], "weight": 0.93, "kind": "synonym"}
+{"term": "勤工岗", "expansions": ["校内勤工助学岗位", "校内固定排班兼职"], "weight": 0.9, "kind": "synonym"}
+{"term": "打工/搞钱", "expansions": ["兼职", "校外兼职", "赚取生活费"], "weight": 0.88, "kind": "colloquial"}
+{"term": "助学金", "expansions": ["国家助学金", "家庭经济困难学生资助"], "weight": 0.92, "kind": "synonym"}
+{"term": "国奖", "expansions": ["国家奖学金"], "weight": 0.96, "kind": "synonym"}
+{"term": "校奖", "expansions": ["校级奖学金"], "weight": 0.9, "kind": "synonym"}
+{"term": "困难认定/贫认", "expansions": ["家庭经济困难学生认定", "贫困生认定"], "weight": 0.88, "kind": "colloquial"}
+{"term": "GPA/绩点", "expansions": ["平均学分绩点", "学业成绩排名"], "weight": 0.95, "kind": "bilingual"}
+{"term": "挂科", "expansions": ["课程不及格", "补考重修"], "weight": 0.95, "kind": "colloquial"}
+{"term": "保研", "expansions": ["推荐免试攻读研究生", "推免"], "weight": 0.95, "kind": "synonym"}
+{"term": "跑单", "expansions": ["外卖配送兼职", "众包骑手"], "weight": 0.85, "kind": "colloquial"}
+{"term": "应急金", "expansions": ["应急储蓄", "备用金", "风险缓冲金"], "weight": 0.9, "kind": "synonym"}
+{"term": "断供", "expansions": ["停止提供生活费", "经济上彻底不靠家里"], "weight": 0.85, "kind": "colloquial"}
+{"term": "奖学金", "expansions": ["国家奖学金", "国家励志奖学金", "校级奖学金"], "weight": 0.9, "kind": "hypernym"}
+{"term": "三角关系", "expansions": ["家庭三角化", "父母冲突中把孩子拉作第三方的模式"], "weight": 0.9, "kind": "synonym"}
+{"term": "传话筒", "expansions": ["父母之间的信息转达者", "夹在中间带话的人"], "weight": 0.95, "kind": "colloquial"}
+{"term": "夹心饼干", "expansions": ["被夹在父母冲突中间的孩子", "三角关系中的孩子"], "weight": 0.85, "kind": "colloquial"}
+{"term": "站队", "expansions": ["选边站", "评理并判定谁对谁错"], "weight": 0.92, "kind": "colloquial"}
+{"term": "不站队", "expansions": ["保持中立不评理", "不选边但保留共情与边界"], "weight": 0.93, "kind": "synonym"}
+{"term": "课题分离", "expansions": ["阿德勒心理学概念", "分清谁的课题与后果由谁承担"], "weight": 0.95, "kind": "synonym"}
+{"term": "情感勒索", "expansions": ["情绪勒索", "用愧疚威胁道德绑架逼对方就范"], "weight": 0.94, "kind": "synonym"}
+{"term": "情绪配偶", "expansions": ["亲职化", "孩子被迫承担伴侣的情绪陪伴功能"], "weight": 0.82, "kind": "synonym"}
+{"term": "和稀泥", "expansions": ["无原则调和", "各打五十大板回避真正问题"], "weight": 0.88, "kind": "colloquial"}
+{"term": "冷暴力", "expansions": ["沉默对待", "故意冷落与被动攻击"], "weight": 0.86, "kind": "colloquial"}
+{"term": "家暴", "expansions": ["家庭暴力", "身体精神经济控制或威胁行为"], "weight": 0.95, "kind": "colloquial"}
+{"term": "心理中心", "expansions": ["学校心理健康教育与咨询中心", "高校心理咨询服务"], "weight": 0.93, "kind": "colloquial"}
+{"term": "导员", "expansions": ["辅导员", "学院学生工作老师"], "weight": 0.95, "kind": "colloquial"}
+{"term": "树洞", "expansions": ["匿名倾诉渠道", "校园匿名心理支持"], "weight": 0.8, "kind": "colloquial"}
+{"term": "PUA", "expansions": ["情感操控", "精神控制与煤气灯效应"], "weight": 0.84, "kind": "bilingual"}
+{"term": "交换", "expansions": ["校际交换项目", "交流项目"], "weight": 0.95, "kind": "colloquial"}
+{"term": "访学", "expansions": ["海外访学", "自费访学项目"], "weight": 0.88, "kind": "colloquial"}
+{"term": "GPA", "expansions": ["平均学分绩点", "绩点"], "weight": 0.95, "kind": "bilingual"}
+{"term": "语言分", "expansions": ["语言成绩", "雅思托福成绩"], "weight": 0.85, "kind": "colloquial"}
+{"term": "PS", "expansions": ["个人陈述", "动机信"], "weight": 0.9, "kind": "bilingual"}
+{"term": "CV", "expansions": ["个人简历", "申请简历"], "weight": 0.88, "kind": "bilingual"}
+{"term": "面经", "expansions": ["面试经验", "选拔面试真题"], "weight": 0.8, "kind": "colloquial"}
+{"term": "offer", "expansions": ["录取通知", "提名资格"], "weight": 0.86, "kind": "bilingual"}
+{"term": "学分置换", "expansions": ["学分认定", "课程置换"], "weight": 0.85, "kind": "synonym"}
+{"term": "保底", "expansions": ["稳妥志愿", "保底项目"], "weight": 0.82, "kind": "colloquial"}
+{"term": "冲稳保", "expansions": ["冲刺项目", "稳妥项目", "保底项目"], "weight": 0.78, "kind": "colloquial"}
+{"term": "国际处", "expansions": ["国际合作与交流处", "港澳台办公室"], "weight": 0.88, "kind": "synonym"}
+{"term": "延毕", "expansions": ["延期毕业", "学分不足延迟毕业"], "weight": 0.8, "kind": "colloquial"}
+{"term": "暑校", "expansions": ["暑期学校", "暑期交流项目"], "weight": 0.85, "kind": "colloquial"}
+{"term": "宿管", "expansions": ["宿舍管理员", "宿舍前台/住宿办公室"], "weight": 0.8, "kind": "colloquial"}
+{"term": "押一付三", "expansions": ["押金一个月房租、一次性付三个月房租", "常见租房付款方式"], "weight": 0.75, "kind": "colloquial"}
+{"term": "二房东", "expansions": ["转租人", "次级出租人"], "weight": 0.85, "kind": "colloquial"}
+{"term": "homestay", "expansions": ["寄宿家庭", "当地家庭寄宿"], "weight": 0.9, "kind": "bilingual"}
+{"term": "roommate", "expansions": ["室友", "合租人"], "weight": 0.9, "kind": "bilingual"}
+{"term": "水电网暖", "expansions": ["水电暖网等杂费", "utilities（公用事业账单）"], "weight": 0.85, "kind": "colloquial"}
+{"term": "押金", "expansions": ["security deposit", "保证金"], "weight": 0.9, "kind": "bilingual"}
+{"term": "退租", "expansions": ["终止租约", "搬离并交还房屋", "move-out"], "weight": 0.85, "kind": "synonym"}
+{"term": "走读", "expansions": ["通勤上学", "校外居住往返校区"], "weight": 0.8, "kind": "colloquial"}
+{"term": "通勤", "expansions": ["上下学路程", "commute"], "weight": 0.85, "kind": "bilingual"}
+{"term": "宵禁", "expansions": ["门禁时间", "curfew"], "weight": 0.85, "kind": "bilingual"}
+{"term": "查房", "expansions": ["房屋状况检查", "inspection"], "weight": 0.75, "kind": "colloquial"}
+{"term": "转租", "expansions": ["sublet", "分租"], "weight": 0.85, "kind": "bilingual"}
+{"term": "死约", "expansions": ["固定期限不可提前解约合同", "fixed-term lease"], "weight": 0.8, "kind": "colloquial"}
+{"term": "拎包入住", "expansions": ["带家具可立即入住房源", "move-in ready"], "weight": 0.7, "kind": "colloquial"}
+{"term": "暑校", "expansions": ["暑期学校", "海外暑期课程"], "weight": 0.96, "kind": "synonym"}
+{"term": "summer school", "expansions": ["暑期学校", "海外暑校"], "weight": 0.92, "kind": "bilingual"}
+{"term": "水项目", "expansions": ["低含金量项目", "轻松水课项目"], "weight": 0.78, "kind": "colloquial"}
+{"term": "水课", "expansions": ["轻松课程", "给分虚高的通识选修课"], "weight": 0.85, "kind": "colloquial"}
+{"term": "转学分", "expansions": ["学分转换", "课程学分认定"], "weight": 0.92, "kind": "synonym"}
+{"term": "强推", "expansions": ["强力推荐信", "有具体细节的教授推荐信"], "weight": 0.88, "kind": "colloquial"}
+{"term": "套磁", "expansions": ["主动联系教授", "邮件沟通申请意向"], "weight": 0.84, "kind": "colloquial"}
+{"term": "保研", "expansions": ["推荐免试研究生", "推免"], "weight": 0.94, "kind": "synonym"}
+{"term": "双非", "expansions": ["非985/211本科院校", "普通一本二本院校"], "weight": 0.86, "kind": "colloquial"}
+{"term": "背景提升", "expansions": ["软背景提升", "申请背景增强"], "weight": 0.86, "kind": "synonym"}
+{"term": "游学团", "expansions": ["短期研学旅行", "非学分游学项目"], "weight": 0.82, "kind": "colloquial"}
+{"term": "ddl", "expansions": ["申请截止日期", "deadline"], "weight": 0.9, "kind": "bilingual"}
+{"term": "offer", "expansions": ["录取通知", "录取结果"], "weight": 0.82, "kind": "bilingual"}
+{"term": "大牛教授", "expansions": ["终身教授", "知名学者"], "weight": 0.78, "kind": "colloquial"}
+{"term": "中介", "expansions": ["留学中介", "项目代理机构"], "weight": 0.84, "kind": "colloquial"}
+{"term": "换学分", "expansions": ["学分认定", "课程学分转换", "转学分"], "weight": 0.95, "kind": "colloquial"}
+{"term": "转学分", "expansions": ["学分认定", "课程转换", "转学分申请"], "weight": 0.95, "kind": "synonym"}
+{"term": "认课", "expansions": ["课程认定", "课程匹配", "学分认定"], "weight": 0.9, "kind": "colloquial"}
+{"term": "预审", "expansions": ["课程预审", "转学分预审", "院系预审"], "weight": 0.9, "kind": "colloquial"}
+{"term": "大纲", "expansions": ["教学大纲", "课程大纲", "syllabus"], "weight": 0.95, "kind": "colloquial"}
+{"term": "Syllabus", "expansions": ["教学大纲", "课程大纲"], "weight": 0.95, "kind": "bilingual"}
+{"term": "培养方案", "expansions": ["专业培养方案", "人才培养方案", "毕业学分要求"], "weight": 0.95, "kind": "synonym"}
+{"term": "教务", "expansions": ["教务处", "教务系统", "教务办"], "weight": 0.9, "kind": "colloquial"}
+{"term": "必修", "expansions": ["必修课", "专业必修课", "公共必修课"], "weight": 0.95, "kind": "colloquial"}
+{"term": "选修", "expansions": ["选修课", "专业选修课", "通识选修课"], "weight": 0.95, "kind": "colloquial"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程", "给分高的选修课"], "weight": 0.9, "kind": "colloquial"}
+{"term": "GPA", "expansions": ["平均学分绩点", "绩点", "平均成绩"], "weight": 0.95, "kind": "bilingual"}
+{"term": "ECTS", "expansions": ["欧洲学分转换系统", "欧洲学分", "欧盟学分"], "weight": 0.9, "kind": "bilingual"}
+{"term": "延毕", "expansions": ["延期毕业", "延长学习年限", "毕业审核不通过"], "weight": 0.9, "kind": "colloquial"}
+{"term": "保研", "expansions": ["推荐免试研究生", "推免", "保送读研"], "weight": 0.9, "kind": "colloquial"}
+{"term": "破冰", "expansions": ["打破尴尬", "初次搭话", "社交开场"], "weight": 0.92, "kind": "colloquial"}
+{"term": "社恐", "expansions": ["社交焦虑", "害怕社交", "内向慢热"], "weight": 0.95, "kind": "colloquial"}
+{"term": "社牛", "expansions": ["社交达人", "外向自来熟", "社交悍匪"], "weight": 0.93, "kind": "colloquial"}
+{"term": "i人", "expansions": ["内向型人格", "慢热型社交者", "社交电量低的人"], "weight": 0.9, "kind": "colloquial"}
+{"term": "搭子", "expansions": ["活动伙伴", "轻社交关系", "固定玩伴"], "weight": 0.92, "kind": "colloquial"}
+{"term": "百团大战", "expansions": ["社团招新", "社团纳新活动"], "weight": 0.94, "kind": "colloquial"}
+{"term": "放鸽子", "expansions": ["爽约", "临时取消约定", "鸽了"], "weight": 0.95, "kind": "colloquial"}
+{"term": "AA", "expansions": ["均摊费用", "各付各的", "平摊账单"], "weight": 0.95, "kind": "bilingual"}
+{"term": "查户口", "expansions": ["盘问式聊天", "连续追问隐私"], "weight": 0.9, "kind": "colloquial"}
+{"term": "边界感", "expansions": ["社交边界", "分寸感", "个人空间意识"], "weight": 0.95, "kind": "colloquial"}
+{"term": "混脸熟", "expansions": ["刷存在感", "先熟悉起来", "露脸"], "weight": 0.85, "kind": "colloquial"}
+{"term": "small talk", "expansions": ["寒暄", "日常闲聊", "非正式交谈"], "weight": 0.92, "kind": "bilingual"}
+{"term": "personal space", "expansions": ["个人空间", "社交距离", "身体边界"], "weight": 0.92, "kind": "bilingual"}
+{"term": "局", "expansions": ["聚会", "饭局", "活动场子"], "weight": 0.88, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报", "小组presentation"], "weight": 0.95, "kind": "bilingual"}
+{"term": "culture shock", "expansions": ["文化冲击", "文化休克", "跨文化适应压力"], "weight": 0.92, "kind": "bilingual"}
+{"term": "蜜月期", "expansions": ["文化冲击蜜月期", "初到新鲜期", "新鲜兴奋期"], "weight": 0.88, "kind": "synonym"}
+{"term": "低落期", "expansions": ["文化冲击低落期", "情绪低谷期", "想家崩溃期"], "weight": 0.9, "kind": "synonym"}
+{"term": "适应期", "expansions": ["文化冲击适应期", "跨文化调适期", "新环境适应阶段"], "weight": 0.9, "kind": "synonym"}
+{"term": "想家", "expansions": ["思乡情绪", "念家", "homesickness"], "weight": 0.93, "kind": "colloquial"}
+{"term": "emo", "expansions": ["情绪低落", "低落期", "想家破防"], "weight": 0.86, "kind": "bilingual"}
+{"term": "破防", "expansions": ["情绪崩溃", "被戳中泪点", "突然绷不住"], "weight": 0.84, "kind": "colloquial"}
+{"term": "语言焦虑", "expansions": ["外语焦虑", "开口焦虑", "口语紧张"], "weight": 0.86, "kind": "synonym"}
+{"term": "心理中心", "expansions": ["学校心理咨询中心", "心理健康教育中心", "校心理中心"], "weight": 0.92, "kind": "colloquial"}
+{"term": "约咨询", "expansions": ["预约心理咨询", "初访预约", "找心理老师聊聊"], "weight": 0.9, "kind": "colloquial"}
+{"term": "导员", "expansions": ["辅导员", "学院辅导员", "思政辅导员"], "weight": 0.9, "kind": "colloquial"}
+{"term": "搭子", "expansions": ["饭搭子", "活动搭子", "同伴支持"], "weight": 0.82, "kind": "colloquial"}
+{"term": "早八", "expansions": ["上午第一节课", "早课"], "weight": 0.88, "kind": "colloquial"}
+{"term": "Pre", "expansions": ["课堂展示", "PPT汇报", "presentation"], "weight": 0.86, "kind": "bilingual"}
+{"term": "水课", "expansions": ["通识选修课", "轻松课程", "给分松的课"], "weight": 0.82, "kind": "colloquial"}
+{"term": "开户", "expansions": ["银行开户", "开立当地账户", "开通银行账户"], "weight": 0.95, "kind": "colloquial"}
+{"term": "办卡", "expansions": ["申请当地银行卡", "办理借记卡", "开卡"], "weight": 0.9, "kind": "colloquial"}
+{"term": "换汇", "expansions": ["结汇", "购汇", "兑换外币", "货币兑换"], "weight": 0.95, "kind": "synonym"}
+{"term": "跨境汇款", "expansions": ["国际电汇", "境外汇款", "跨境转账", "wire transfer"], "weight": 0.95, "kind": "bilingual"}
+{"term": "手机套餐", "expansions": ["电话卡套餐", "月租计划", "SIM plan"], "weight": 0.9, "kind": "bilingual"}
+{"term": "学生折扣", "expansions": ["学生优惠", "学生价", "student discount"], "weight": 0.95, "kind": "bilingual"}
+{"term": "记账", "expansions": ["记流水", "收支记录", "日常账本"], "weight": 0.9, "kind": "synonym"}
+{"term": "吃土", "expansions": ["生活费见底", "月底没钱", "预算花光"], "weight": 0.85, "kind": "colloquial"}
+{"term": "月度预算", "expansions": ["月预算", "生活费规划", "monthly budget"], "weight": 0.95, "kind": "synonym"}
+{"term": "固定支出", "expansions": ["刚性开销", "必花项", "fixed costs"], "weight": 0.85, "kind": "synonym"}
+{"term": "浮动支出", "expansions": ["弹性消费", "可削减开销", "variable spending"], "weight": 0.85, "kind": "synonym"}
+{"term": "应急金", "expansions": ["备用金", "缓冲金", "emergency fund"], "weight": 0.9, "kind": "synonym"}
+{"term": "隐形费用", "expansions": ["手续费", "汇损", "中转行扣费", "hidden fees"], "weight": 0.85, "kind": "hypernym"}
+{"term": "生活费", "expansions": ["月度开销", "living allowance", "日常开销"], "weight": 0.9, "kind": "synonym"}
+{"term": "羊毛", "expansions": ["优惠", "返现", "折扣活动"], "weight": 0.8, "kind": "colloquial"}
+{"term": "24h热线", "expansions": ["校内24小时紧急电话", "校园安保电话", "学校值班电话"], "weight": 0.9, "kind": "colloquial"}
+{"term": "校警", "expansions": ["校园安保", "校警队", "campus police/safety"], "weight": 0.86, "kind": "colloquial"}
+{"term": "学保", "expansions": ["学生旅行保险", "海外学生医疗保险", "留学生保险"], "weight": 0.88, "kind": "colloquial"}
+{"term": "校医院", "expansions": ["校内诊所", "大学健康中心", "student health center"], "weight": 0.92, "kind": "synonym"}
+{"term": "转诊单", "expansions": ["转诊信", "转介信", "referral"], "weight": 0.89, "kind": "bilingual"}
+{"term": "急诊", "expansions": ["ER", "A&E", "emergency room", "急诊室"], "weight": 0.9, "kind": "bilingual"}
+{"term": "救护车", "expansions": ["ambulance", "急救车"], "weight": 0.85, "kind": "bilingual"}
+{"term": "领保", "expansions": ["领事保护", "使领馆求助", "领事协助"], "weight": 0.88, "kind": "colloquial"}
+{"term": "补证", "expansions": ["补办护照", "旅行证补发", "挂失补办"], "weight": 0.82, "kind": "colloquial"}
+{"term": "报案回执", "expansions": ["报警回执", "police report", "报案证明"], "weight": 0.88, "kind": "synonym"}
+{"term": "直付", "expansions": ["保险直付", "网络医院直付", "direct billing"], "weight": 0.84, "kind": "bilingual"}
+{"term": "垫付", "expansions": ["先自费后报销", "先垫后报"], "weight": 0.82, "kind": "colloquial"}
+{"term": "换汇", "expansions": ["私下换汇", "换钱", "私下兑换外币"], "weight": 0.82, "kind": "colloquial"}
+{"term": "电诈", "expansions": ["电信诈骗", "网络诈骗", "scam"], "weight": 0.86, "kind": "colloquial"}
+{"term": "国际处", "expansions": ["国际学生办公室", "ISSO", "留学生办公室"], "weight": 0.86, "kind": "colloquial"}
+{"term": "保命清单", "expansions": ["随身应急清单", "紧急联系清单"], "weight": 0.78, "kind": "colloquial"}
+{"term": "刷单", "expansions": ["虚假兼职刷信誉", "网络兼职诈骗", "做任务返利"], "weight": 0.95, "kind": "colloquial"}
+{"term": "返利", "expansions": ["垫付返现", "任务返佣", "小额返利诱饵"], "weight": 0.9, "kind": "colloquial"}
+{"term": "止付", "expansions": ["紧急止付", "账户临时冻结", "资金拦截"], "weight": 0.95, "kind": "synonym"}
+{"term": "冻结", "expansions": ["账户冻结", "涉案资金冻结", "司法冻结"], "weight": 0.92, "kind": "synonym"}
+{"term": "反诈App", "expansions": ["国家反诈中心App", "国家反诈中心"], "weight": 0.95, "kind": "colloquial"}
+{"term": "96110", "expansions": ["全国反诈劝阻专线", "反诈专线", "预警劝阻电话"], "weight": 0.93, "kind": "synonym"}
+{"term": "注销校园贷", "expansions": ["冒充金融平台注销账户诈骗", "学生贷账户注销骗局", "征信恐吓诈骗"], "weight": 0.92, "kind": "colloquial"}
+{"term": "客服退款", "expansions": ["冒充电商物流客服诈骗", "订单退款诈骗", "理赔诈骗"], "weight": 0.9, "kind": "colloquial"}
+{"term": "跑分", "expansions": ["帮助信息网络犯罪活动", "洗钱跑分", "涉诈资金过账"], "weight": 0.88, "kind": "colloquial"}
+{"term": "两卡", "expansions": ["电话卡银行卡", "涉诈银行卡电话卡", "出租出借账户"], "weight": 0.85, "kind": "colloquial"}
+{"term": "水房", "expansions": ["洗钱窝点", "资金拆分团伙", "赃款转移环节"], "weight": 0.8, "kind": "colloquial"}
+{"term": "安全账户", "expansions": ["诈骗话术虚构账户", "清查账户骗局", "公检法诈骗关键词"], "weight": 0.86, "kind": "colloquial"}
+{"term": "受案回执", "expansions": ["接报案回执", "受案登记表", "报案凭证"], "weight": 0.88, "kind": "synonym"}
+{"term": "杀猪盘", "expansions": ["网络交友诱导投资诈骗", "婚恋交友诈骗", "虚假投资平台"], "weight": 0.9, "kind": "colloquial"}
+{"term": "紧急止付", "expansions": ["emergency stop-payment", "fund freeze request", "urgent payment interception"], "weight": 0.87, "kind": "bilingual"}
+{"term": "饭卡", "expansions": ["校园卡", "校园一卡通"], "weight": 0.95, "kind": "colloquial"}
+{"term": "一卡通", "expansions": ["校园卡", "校园一卡通"], "weight": 0.9, "kind": "synonym"}
+{"term": "学生卡", "expansions": ["校园卡", "学生证（易混）"], "weight": 0.8, "kind": "colloquial"}
+{"term": "挂失", "expansions": ["挂失冻结", "报失", "冻结卡片"], "weight": 0.9, "kind": "synonym"}
+{"term": "补卡", "expansions": ["补办校园卡", "换卡", "重新办卡"], "weight": 0.92, "kind": "colloquial"}
+{"term": "解挂", "expansions": ["解除挂失", "恢复使用", "取消冻结"], "weight": 0.88, "kind": "synonym"}
+{"term": "卡中心", "expansions": ["校园卡服务中心", "一卡通服务中心", "卡务中心"], "weight": 0.85, "kind": "colloquial"}
+{"term": "临时卡", "expansions": ["临时校园卡", "应急卡", "临时饭卡"], "weight": 0.85, "kind": "synonym"}
+{"term": "工本费", "expansions": ["补卡费", "制卡费", "补办费用"], "weight": 0.82, "kind": "synonym"}
+{"term": "水控", "expansions": ["洗澡水控", "热水刷卡机", "浴室刷卡器"], "weight": 0.8, "kind": "colloquial"}
+{"term": "闸机", "expansions": ["宿舍门禁", "门禁权限", "刷脸闸机"], "weight": 0.8, "kind": "colloquial"}
+{"term": "失物招领", "expansions": ["拾物招领", "丢失物品认领", "服务台认领"], "weight": 0.85, "kind": "synonym"}
+{"term": "企业号", "expansions": ["学校微信企业号", "校园App", "智慧校园平台"], "weight": 0.78, "kind": "colloquial"}
+{"term": "滴卡", "expansions": ["刷校园卡", "刷卡消费", "扫码消费"], "weight": 0.72, "kind": "colloquial"}
+{"term": "Campus card", "expansions": ["校园卡", "一卡通"], "weight": 0.9, "kind": "bilingual"}
+{"term": "驿站", "expansions": ["快递驿站", "代收点", "菜鸟驿站", "末端投递点"], "weight": 0.95, "kind": "colloquial"}
+{"term": "冒领", "expansions": ["他人代领", "错领", "非本人取件", "快件被他人领取"], "weight": 0.9, "kind": "synonym"}
+{"term": "保价", "expansions": ["保价条款", "声明价值", "保价服务", "按保价金额赔偿"], "weight": 0.95, "kind": "synonym"}
+{"term": "12305", "expansions": ["邮政业消费者申诉电话", "国家邮政局申诉", "邮政管理局投诉", "12345政务热线"], "weight": 0.9, "kind": "colloquial"}
+{"term": "开箱视频", "expansions": ["拆包录像", "验货视频", "开箱取证", "一镜到底录像"], "weight": 0.9, "kind": "colloquial"}
+{"term": "面单", "expansions": ["快递单", "运单", "电子面单", "快递面单号"], "weight": 0.85, "kind": "synonym"}
+{"term": "派件", "expansions": ["派送", "送货上门", "末端投递", "投递"], "weight": 0.85, "kind": "synonym"}
+{"term": "签收", "expansions": ["确认收货", "投递完成", "验收签收", "代签收"], "weight": 0.9, "kind": "synonym"}
+{"term": "破损", "expansions": ["运输损毁", "压坏", "内件损坏", "外包装破损"], "weight": 0.9, "kind": "synonym"}
+{"term": "丢件", "expansions": ["快递丢失", "快件遗失", "件没了", "未收到货"], "weight": 0.9, "kind": "colloquial"}
+{"term": "理赔", "expansions": ["索赔", "赔付", "赔偿申请", "要求赔偿"], "weight": 0.9, "kind": "synonym"}
+{"term": "拒赔", "expansions": ["不予赔偿", "推诿", "免责条款", "拒绝赔付"], "weight": 0.85, "kind": "synonym"}
+{"term": "虚假签收", "expansions": ["代签收", "私自签收", "未授权签收", "显示签收未收到"], "weight": 0.9, "kind": "colloquial"}
+{"term": "投诉", "expansions": ["维权", "立案", "工单", "申诉"], "weight": 0.85, "kind": "synonym"}
+{"term": "到付", "expansions": ["货到付款", "运费到付", "签收付款"], "weight": 0.8, "kind": "colloquial"}
+{"term": "身份证", "expansions": ["居民身份证", "二代身份证"], "weight": 0.95, "kind": "colloquial"}
+{"term": "补证 / 补身份证", "expansions": ["居民身份证补领", "异地补办"], "weight": 0.9, "kind": "colloquial"}
+{"term": "挂失", "expansions": ["居民身份证挂失申报", "证件挂失登记"], "weight": 0.9, "kind": "synonym"}
+{"term": "临时证", "expansions": ["临时居民身份证", "临时身份证"], "weight": 0.88, "kind": "colloquial"}
+{"term": "乘车证明", "expansions": ["临时乘车身份证明", "铁路临时身份证明"], "weight": 0.82, "kind": "colloquial"}
+{"term": "回执", "expansions": ["受理回执", "挂失回执", "办证回执"], "weight": 0.85, "kind": "colloquial"}
+{"term": "跨省通办 / 异地办", "expansions": ["居民身份证异地受理", "全国通办"], "weight": 0.85, "kind": "synonym"}
+{"term": "一证通查", "expansions": ["全国移动电话卡一证通查", "名下手机卡查询"], "weight": 0.8, "kind": "synonym"}
+{"term": "查征信", "expansions": ["个人信用报告查询", "央行征信报告"], "weight": 0.82, "kind": "colloquial"}
+{"term": "电子身份证", "expansions": ["电子身份凭证", "网证", "公安电子身份码"], "weight": 0.8, "kind": "bilingual"}
+{"term": "户籍地", "expansions": ["常住户口所在地", "老家派出所"], "weight": 0.78, "kind": "synonym"}
+{"term": "被冒用", "expansions": ["身份信息被冒用", "身份证被他人使用"], "weight": 0.85, "kind": "synonym"}
+{"term": "白跑一趟", "expansions": ["材料不全被退回", "未受理"], "weight": 0.7, "kind": "colloquial"}
+{"term": "ID card", "expansions": ["居民身份证", "Resident Identity Card"], "weight": 0.75, "kind": "bilingual"}
+{"term": "押一付三", "expansions": ["押一个月租金、付三个月租金", "租金支付方式"], "weight": 0.9, "kind": "colloquial"}
+{"term": "押金条", "expansions": ["押金收据", "保证金凭证"], "weight": 0.86, "kind": "synonym"}
+{"term": "二房东", "expansions": ["转租人", "次出租人", "sublessor"], "weight": 0.9, "kind": "colloquial"}
+{"term": "退租", "expansions": ["退房", "腾房", "解除租赁合同"], "weight": 0.9, "kind": "synonym"}
+{"term": "验房", "expansions": ["房屋交接验收", "退租查验", "收房检查"], "weight": 0.85, "kind": "colloquial"}
+{"term": "交接单", "expansions": ["房屋交接单", "物品设施清单", "验收单"], "weight": 0.85, "kind": "synonym"}
+{"term": "甲醛房", "expansions": ["装修污染超标房", "室内空气质量不合格房屋"], "weight": 0.8, "kind": "colloquial"}
+{"term": "霸王条款", "expansions": ["不公平格式条款", "排除承租人主要权利的条款"], "weight": 0.85, "kind": "colloquial"}
+{"term": "网上立案", "expansions": ["人民法院在线服务", "在线诉讼", "微法院"], "weight": 0.82, "kind": "synonym"}
+{"term": "小额诉讼", "expansions": ["小额诉讼程序", "一审终审程序"], "weight": 0.75, "kind": "hypernym"}
+{"term": "调解", "expansions": ["人民调解", "诉前调解", "街道司法所调解"], "weight": 0.8, "kind": "hypernym"}
+{"term": "催告函", "expansions": ["书面催告", "履约催告通知", "律师函（升级版）"], "weight": 0.76, "kind": "synonym"}
+{"term": "正常损耗", "expansions": ["正常使用磨损", "自然折旧", "normal wear and tear"], "weight": 0.8, "kind": "synonym"}
+{"term": "deposit", "expansions": ["押金", "保证金"], "weight": 0.7, "kind": "bilingual"}
+{"term": "转租", "expansions": ["分租", "二租", "sublet"], "weight": 0.76, "kind": "synonym"}
+{"term": "违规电器", "expansions": ["大功率电器", "宿舍禁用电器", "违章电器"], "weight": 0.92, "kind": "colloquial"}
+{"term": "热得快", "expansions": ["电热棒", "浸入式电加热器", "大功率加热器具"], "weight": 0.85, "kind": "colloquial"}
+{"term": "拉闸", "expansions": ["切断电源", "断开总开关", "断电"], "weight": 0.9, "kind": "colloquial"}
+{"term": "电瓶", "expansions": ["电动车电池", "锂电池组", "蓄电池"], "weight": 0.88, "kind": "colloquial"}
+{"term": "炸了", "expansions": ["爆燃", "热失控", "起火爆炸"], "weight": 0.86, "kind": "colloquial"}
+{"term": "提拔握压", "expansions": ["灭火器操作四步法", "灭火器使用口诀", "灭火器正确使用方法"], "weight": 0.84, "kind": "colloquial"}
+{"term": "事故认定", "expansions": ["火灾事故认定书", "消防火灾原因认定", "起火原因鉴定"], "weight": 0.87, "kind": "synonym"}
+{"term": "宿管", "expansions": ["宿舍管理员", "公寓辅导员", "楼管阿姨"], "weight": 0.9, "kind": "colloquial"}
+{"term": "房东", "expansions": ["出租人", "房屋业主", "二房东"], "weight": 0.88, "kind": "synonym"}
+{"term": "学平险", "expansions": ["学生平安保险", "学生意外伤害保险", "校园综合险"], "weight": 0.86, "kind": "colloquial"}
+{"term": "公责险", "expansions": ["校方责任险", "学校责任保险", "校园公众责任险"], "weight": 0.83, "kind": "colloquial"}
+{"term": "三者险", "expansions": ["机动车第三者责任保险", "第三方责任险", "责任保险"], "weight": 0.82, "kind": "colloquial"}
+{"term": "fire extinguisher", "expansions": ["灭火器", "消防器材"], "weight": 0.8, "kind": "bilingual"}
+{"term": "丢机", "expansions": ["手机丢失", "手机被盗", "手机遗失"], "weight": 0.9, "kind": "colloquial"}
+{"term": "挂失", "expansions": ["SIM卡挂失", "紧急停机", "号码停用"], "weight": 0.92, "kind": "synonym"}
+{"term": "补卡", "expansions": ["补办SIM卡", "换卡不换号", "营业厅换卡"], "weight": 0.9, "kind": "colloquial"}
+{"term": "查找", "expansions": ["查找我的iPhone", "查找设备", "设备定位", "厂商云服务"], "weight": 0.85, "kind": "colloquial"}
+{"term": "锁机", "expansions": ["远程锁定", "丢失模式", "锁屏留言"], "weight": 0.82, "kind": "colloquial"}
+{"term": "抹机", "expansions": ["远程抹除", "清除数据", "恢复出厂设置"], "weight": 0.8, "kind": "colloquial"}
+{"term": "双验", "expansions": ["双重验证", "两步验证", "2FA"], "weight": 0.85, "kind": "colloquial"}
+{"term": "免密", "expansions": ["小额免密支付", "免密代扣", "免密额度"], "weight": 0.85, "kind": "colloquial"}
+{"term": "统一身份", "expansions": ["学校统一身份认证", "信息门户账号", "教务系统账号"], "weight": 0.82, "kind": "colloquial"}
+{"term": "校园卡", "expansions": ["一卡通", "饭卡", "门禁卡"], "weight": 0.88, "kind": "synonym"}
+{"term": "导员", "expansions": ["辅导员", "班主任", "学院学生工作老师"], "weight": 0.9, "kind": "colloquial"}
+{"term": "验证码", "expansions": ["短信验证码", "动态码", "OTP"], "weight": 0.9, "kind": "bilingual"}
+{"term": "盗号", "expansions": ["账号被盗", "异常登录", "账号被顶"], "weight": 0.88, "kind": "colloquial"}
+{"term": "备用机", "expansions": ["旧手机", "二手机", "临时用机"], "weight": 0.85, "kind": "colloquial"}
+{"term": "被洗", "expansions": ["账号被清空", "资金被盗刷", "余额被转走"], "weight": 0.78, "kind": "colloquial"}
+{"term": "欠薪", "expansions": ["拖欠工资", "克扣报酬", "不发钱", "拖工资"], "weight": 0.95, "kind": "colloquial"}
+{"term": "讨薪", "expansions": ["追讨工资", "催款", "要钱", "维权要账"], "weight": 0.9, "kind": "colloquial"}
+{"term": "兼职", "expansions": ["打零工", "part-time job", "副业", "课余打工"], "weight": 0.92, "kind": "synonym"}
+{"term": "实习", "expansions": ["实习期", "实训", "internship", "下厂实践"], "weight": 0.9, "kind": "synonym"}
+{"term": "劳动监察", "expansions": ["劳动保障监察大队", "监察投诉", "12333", "人社局投诉"], "weight": 0.88, "kind": "hypernym"}
+{"term": "仲裁", "expansions": ["劳动仲裁", "劳仲", "劳动争议仲裁委员会"], "weight": 0.9, "kind": "colloquial"}
+{"term": "小额诉讼", "expansions": ["小额法庭", "一审终审", "简易程序"], "weight": 0.82, "kind": "synonym"}
+{"term": "催告", "expansions": ["催款", "发函", "书面通知", "律师函"], "weight": 0.85, "kind": "synonym"}
+{"term": "留痕", "expansions": ["取证", "保留证据", "截图录屏", "证据链"], "weight": 0.88, "kind": "colloquial"}
+{"term": "三件套", "expansions": ["聊天记录", "考勤排班", "工作成果"], "weight": 0.8, "kind": "colloquial"}
+{"term": "非全日制", "expansions": ["小时工", "钟点工", "按小时结算", "part-time employment"], "weight": 0.86, "kind": "synonym"}
+{"term": "劳务关系", "expansions": ["劳务合同", "民事关系", "劳务报酬纠纷"], "weight": 0.84, "kind": "hypernym"}
+{"term": "劳动关系", "expansions": ["劳动合同", "正式工", "事实劳动关系"], "weight": 0.86, "kind": "hypernym"}
+{"term": "12333", "expansions": ["人社热线", "劳动保障热线", "社保咨询电话"], "weight": 0.83, "kind": "bilingual"}
+{"term": "学生工", "expansions": ["兼职生", "暑期工", "勤工助学学生", "打工人"], "weight": 0.82, "kind": "colloquial"}
+{"term": "跑路", "expansions": ["闭店失联", "经营者逃匿", "卷款潜逃"], "weight": 0.92, "kind": "colloquial"}
+{"term": "办卡", "expansions": ["预付卡充值", "预付式消费", "预付款支付"], "weight": 0.9, "kind": "colloquial"}
+{"term": "充卡", "expansions": ["预付款充值", "预付卡消费"], "weight": 0.86, "kind": "synonym"}
+{"term": "打12315", "expansions": ["向市场监管部门投诉", "12315投诉"], "weight": 0.88, "kind": "colloquial"}
+{"term": "告谁", "expansions": ["被投诉人", "经营者主体", "营业执照登记名称"], "weight": 0.85, "kind": "colloquial"}
+{"term": "七天无理由", "expansions": ["七日无理由退货", "七日无理由退款"], "weight": 0.9, "kind": "synonym"}
+{"term": "三倍赔偿", "expansions": ["惩罚性赔偿", "消保法第55条"], "weight": 0.87, "kind": "synonym"}
+{"term": "霸王条款", "expansions": ["格式条款无效", "最终解释权条款", "不退不转条款"], "weight": 0.84, "kind": "synonym"}
+{"term": "包过班", "expansions": ["协议班", "保过班", "不过退费班"], "weight": 0.82, "kind": "colloquial"}
+{"term": "小额诉讼", "expansions": ["小额诉讼程序", "一审终审"], "weight": 0.8, "kind": "synonym"}
+{"term": "支付令", "expansions": ["督促程序", "申请支付令"], "weight": 0.78, "kind": "synonym"}
+{"term": "天眼查", "expansions": ["国家企业信用信息公示系统", "企业信用查询"], "weight": 0.83, "kind": "colloquial"}
+{"term": "12345", "expansions": ["政务服务便民热线", "市长热线"], "weight": 0.8, "kind": "colloquial"}
+{"term": "假货", "expansions": ["假冒伪劣商品", "商标侵权商品"], "weight": 0.85, "kind": "hypernym"}
+{"term": "卡里还有钱", "expansions": ["预付卡余额", "未消费金额"], "weight": 0.82, "kind": "colloquial"}
+{"term": "先学后付", "expansions": ["培训贷", "教育分期", "先就业后付款"], "weight": 0.95, "kind": "colloquial"}
+{"term": "0元入学", "expansions": ["先学后付", "培训贷", "零元入学分期"], "weight": 0.9, "kind": "colloquial"}
+{"term": "培训贷", "expansions": ["教育分期贷款", "职业技能培训贷款", "training loan"], "weight": 0.95, "kind": "bilingual"}
+{"term": "包就业", "expansions": ["就业推荐承诺", "保offer承诺", "包就业协议"], "weight": 0.85, "kind": "colloquial"}
+{"term": "美容贷", "expansions": ["医美分期贷款", "医疗美容消费贷"], "weight": 0.85, "kind": "synonym"}
+{"term": "注销校园贷", "expansions": ["校园贷账户注销诈骗", "征信注销骗局"], "weight": 0.9, "kind": "colloquial"}
+{"term": "解约", "expansions": ["解除合同", "撤销合同", "退课退费"], "weight": 0.9, "kind": "synonym"}
+{"term": "霸王条款", "expansions": ["不公平格式条款", "无效格式条款"], "weight": 0.85, "kind": "colloquial"}
+{"term": "冷静期", "expansions": ["犹豫期", "无理由退费期", "cooling-off period"], "weight": 0.8, "kind": "bilingual"}
+{"term": "上征信", "expansions": ["征信记录", "逾期记录上报征信"], "weight": 0.85, "kind": "colloquial"}
+{"term": "老赖", "expansions": ["失信被执行人", "被执行失信人"], "weight": 0.8, "kind": "colloquial"}
+{"term": "12315", "expansions": ["全国12315平台", "消费者投诉举报热线"], "weight": 0.8, "kind": "synonym"}
+{"term": "12378", "expansions": ["银行保险消费者投诉维权热线", "金融监管投诉热线"], "weight": 0.8, "kind": "synonym"}
+{"term": "套路贷", "expansions": ["诈骗性高利放贷", "校园套路贷"], "weight": 0.85, "kind": "colloquial"}
+{"term": "助学贷", "expansions": ["国家助学贷款", "生源地信用助学贷款"], "weight": 0.8, "kind": "colloquial"}

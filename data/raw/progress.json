@@ -1,0 +1,29 @@
+{
+  "completed_ids": [
+    "career_indie_hacker",
+    "career_interview_growth",
+    "chat_emotions_comfort",
+    "chat_greetings_intro",
+    "chat_meta_humor",
+    "finance_investing_basics",
+    "health_fatloss_fitness",
+    "health_sleep_insomnia",
+    "life_cooking_basics",
+    "life_pets_cats_dogs",
+    "life_travel_planning",
+    "prod_learning_feynman",
+    "prod_procrastination_focus",
+    "sci_blackhole_relativity",
+    "sci_brain_memory",
+    "sci_coffee_caffeine",
+    "sci_quantum_mechanics",
+    "tech_docker_containers",
+    "tech_frontend_react_vue",
+    "tech_git_workflow",
+    "tech_http_https_network",
+    "tech_llm_rag_basics",
+    "tech_python_vs_rust",
+    "tech_sql_vs_nosql"
+  ],
+  "next_atom_id": 193
+}

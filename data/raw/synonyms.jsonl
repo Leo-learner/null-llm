@@ -1,0 +1,299 @@
+{"term": "心累", "expansions": ["累了", "压力", "情绪"], "weight": 0.92, "kind": "colloquial"}
+{"term": "内耗", "expansions": ["焦虑", "情绪"], "weight": 0.9, "kind": "synonym"}
+{"term": "emo", "expansions": ["情绪", "焦虑"], "weight": 0.88, "kind": "colloquial"}
+{"term": "鸭梨", "expansions": ["压力"], "weight": 0.85, "kind": "colloquial"}
+{"term": "烦死了", "expansions": ["压力", "焦虑", "情绪"], "weight": 0.87, "kind": "colloquial"}
+{"term": "躺平", "expansions": ["累了", "压力"], "weight": 0.82, "kind": "colloquial"}
+{"term": "破防", "expansions": ["情绪"], "weight": 0.84, "kind": "colloquial"}
+{"term": "想哭", "expansions": ["情绪", "焦虑"], "weight": 0.8, "kind": "synonym"}
+{"term": "治愈我", "expansions": ["鼓励", "开心"], "weight": 0.81, "kind": "colloquial"}
+{"term": "加油鸭", "expansions": ["鼓励"], "weight": 0.86, "kind": "colloquial"}
+{"term": "stressed", "expansions": ["压力"], "weight": 0.93, "kind": "bilingual"}
+{"term": "anxiety", "expansions": ["焦虑"], "weight": 0.94, "kind": "bilingual"}
+{"term": "tired", "expansions": ["累了"], "weight": 0.9, "kind": "bilingual"}
+{"term": "happy", "expansions": ["开心"], "weight": 0.9, "kind": "bilingual"}
+{"term": "讲个笑话", "expansions": ["笑话", "冷笑话"], "weight": 0.92, "kind": "colloquial"}
+{"term": "码农", "expansions": ["程序员", "笑话"], "weight": 0.9, "kind": "colloquial"}
+{"term": "活着图啥", "expansions": ["人生意义"], "weight": 0.88, "kind": "colloquial"}
+{"term": "周末干啥", "expansions": ["灵感", "周末计划"], "weight": 0.9, "kind": "colloquial"}
+{"term": "没话题聊", "expansions": ["灵感", "闲聊"], "weight": 0.85, "kind": "colloquial"}
+{"term": "失业焦虑", "expansions": ["AI未来", "人工智能"], "weight": 0.75, "kind": "colloquial"}
+{"term": "冷知识", "expansions": ["冷知识", "趣味知识"], "weight": 0.95, "kind": "synonym"}
+{"term": "AI会取代人类吗", "expansions": ["AI未来", "人工智能"], "weight": 0.9, "kind": "synonym"}
+{"term": "meaning of life", "expansions": ["人生意义"], "weight": 0.95, "kind": "bilingual"}
+{"term": "joke", "expansions": ["笑话", "冷笑话"], "weight": 0.9, "kind": "bilingual"}
+{"term": "bored", "expansions": ["灵感", "周末计划"], "weight": 0.7, "kind": "bilingual"}
+{"term": "哲理", "expansions": ["人生意义", "哲学思考"], "weight": 0.8, "kind": "hypernym"}
+{"term": "在吗", "expansions": ["打招呼", "你好", "在不在"], "weight": 0.92, "kind": "colloquial"}
+{"term": "您好", "expansions": ["你好", "打招呼"], "weight": 0.9, "kind": "synonym"}
+{"term": "hi", "expansions": ["你好", "hello", "打招呼"], "weight": 0.95, "kind": "bilingual"}
+{"term": "早安", "expansions": ["早上好", "打招呼", "你好"], "weight": 0.88, "kind": "synonym"}
+{"term": "你叫啥", "expansions": ["你是谁", "自我介绍", "NullLLM"], "weight": 0.9, "kind": "colloquial"}
+{"term": "你是机器人吗", "expansions": ["你是不是大模型", "NullLLM", "纯数据引擎"], "weight": 0.86, "kind": "colloquial"}
+{"term": "大模型", "expansions": ["大语言模型", "LLM", "ChatGPT"], "weight": 0.93, "kind": "hypernym"}
+{"term": "纯数据引擎", "expansions": ["NullLLM", "纯数据驱动", "零推理"], "weight": 0.94, "kind": "synonym"}
+{"term": "陪我聊聊", "expansions": ["日常对话", "聊天", "你能做什么"], "weight": 0.85, "kind": "colloquial"}
+{"term": "拜拜", "expansions": ["再见", "告别", "下次见"], "weight": 0.91, "kind": "colloquial"}
+{"term": "谢谢啦", "expansions": ["谢谢", "感谢"], "weight": 0.89, "kind": "colloquial"}
+{"term": "晚安", "expansions": ["再见", "告别", "打招呼"], "weight": 0.82, "kind": "synonym"}
+{"term": "铁锈", "expansions": ["Rust"], "weight": 0.9, "kind": "colloquial"}
+{"term": "蟒蛇", "expansions": ["Python"], "weight": 0.86, "kind": "colloquial"}
+{"term": "py", "expansions": ["Python"], "weight": 0.95, "kind": "bilingual"}
+{"term": "rs", "expansions": ["Rust"], "weight": 0.8, "kind": "bilingual"}
+{"term": "Ptyhon", "expansions": ["Python"], "weight": 0.72, "kind": "synonym"}
+{"term": "所有权机制", "expansions": ["内存安全", "Rust"], "weight": 0.9, "kind": "synonym"}
+{"term": "借用检查", "expansions": ["内存安全", "所有权机制"], "weight": 0.87, "kind": "synonym"}
+{"term": "学不会", "expansions": ["学习曲线", "Rust学习路线"], "weight": 0.8, "kind": "colloquial"}
+{"term": "跑得慢", "expansions": ["性能", "Python性能"], "weight": 0.84, "kind": "colloquial"}
+{"term": "GC", "expansions": ["垃圾回收", "内存安全", "Python内存管理"], "weight": 0.89, "kind": "bilingual"}
+{"term": "编程语言选型", "expansions": ["Python", "Rust", "学习路线"], "weight": 0.85, "kind": "hypernym"}
+{"term": "Python和Rust结合", "expansions": ["PyO3", "性能优化", "Python Rust结合"], "weight": 0.88, "kind": "hypernym"}
+{"term": "时光机", "expansions": ["Git", "版本控制", "reflog"], "weight": 0.72, "kind": "colloquial"}
+{"term": "代码存档", "expansions": ["commit", "Git仓库"], "weight": 0.82, "kind": "colloquial"}
+{"term": "拉代码", "expansions": ["pull", "fetch"], "weight": 0.85, "kind": "colloquial"}
+{"term": "提代码", "expansions": ["commit", "push"], "weight": 0.83, "kind": "colloquial"}
+{"term": "代码打架", "expansions": ["冲突解决", "merge conflict"], "weight": 0.8, "kind": "colloquial"}
+{"term": "合并代码", "expansions": ["merge", "分支管理"], "weight": 0.88, "kind": "synonym"}
+{"term": "变基", "expansions": ["rebase"], "weight": 0.9, "kind": "bilingual"}
+{"term": "回滚", "expansions": ["reset", "revert"], "weight": 0.86, "kind": "synonym"}
+{"term": "PR", "expansions": ["Pull Request", "代码审查", "分支管理"], "weight": 0.94, "kind": "bilingual"}
+{"term": "主分支", "expansions": ["main", "master"], "weight": 0.91, "kind": "synonym"}
+{"term": "git add", "expansions": ["暂存区", "staging area"], "weight": 0.89, "kind": "bilingual"}
+{"term": "版本控制", "expansions": ["Git", "分支管理", "commit"], "weight": 0.75, "kind": "hypernym"}
+{"term": "关系型数据库", "expansions": ["SQL", "PostgreSQL", "MySQL"], "weight": 0.95, "kind": "hypernym"}
+{"term": "非关系型数据库", "expansions": ["NoSQL", "MongoDB", "Redis"], "weight": 0.95, "kind": "synonym"}
+{"term": "PG", "expansions": ["PostgreSQL"], "weight": 0.96, "kind": "bilingual"}
+{"term": "Postgres", "expansions": ["PostgreSQL"], "weight": 0.94, "kind": "bilingual"}
+{"term": "缓存数据库", "expansions": ["Redis", "缓存"], "weight": 0.88, "kind": "colloquial"}
+{"term": "内存数据库", "expansions": ["Redis"], "weight": 0.85, "kind": "synonym"}
+{"term": "KV数据库", "expansions": ["Redis", "NoSQL"], "weight": 0.87, "kind": "bilingual"}
+{"term": "慢SQL", "expansions": ["索引", "慢查询排查", "PostgreSQL"], "weight": 0.82, "kind": "colloquial"}
+{"term": "连表查询", "expansions": ["SQL", "PostgreSQL"], "weight": 0.8, "kind": "colloquial"}
+{"term": "ACID", "expansions": ["SQL", "PostgreSQL"], "weight": 0.9, "kind": "bilingual"}
+{"term": "B+树索引", "expansions": ["索引"], "weight": 0.88, "kind": "synonym"}
+{"term": "分库分表", "expansions": ["SQL", "NoSQL", "索引"], "weight": 0.78, "kind": "hypernym"}
+{"term": "NoSQL数据库", "expansions": ["NoSQL", "MongoDB", "Redis"], "weight": 0.9, "kind": "bilingual"}
+{"term": "虚机", "expansions": ["虚拟机"], "weight": 0.88, "kind": "colloquial"}
+{"term": "虚拟电脑", "expansions": ["虚拟机"], "weight": 0.75, "kind": "colloquial"}
+{"term": "集装箱", "expansions": ["容器", "Docker镜像"], "weight": 0.72, "kind": "colloquial"}
+{"term": "打包好的应用", "expansions": ["镜像", "Docker"], "weight": 0.78, "kind": "colloquial"}
+{"term": "K8s", "expansions": ["Kubernetes"], "weight": 0.96, "kind": "bilingual"}
+{"term": "VM", "expansions": ["虚拟机"], "weight": 0.95, "kind": "bilingual"}
+{"term": "container", "expansions": ["容器"], "weight": 0.92, "kind": "bilingual"}
+{"term": "docker image", "expansions": ["镜像"], "weight": 0.93, "kind": "bilingual"}
+{"term": "容器化", "expansions": ["Docker", "容器"], "weight": 0.85, "kind": "synonym"}
+{"term": "doker", "expansions": ["Docker"], "weight": 0.78, "kind": "synonym"}
+{"term": "集群编排", "expansions": ["Kubernetes", "容器编排"], "weight": 0.84, "kind": "hypernym"}
+{"term": "云原生", "expansions": ["Docker", "Kubernetes", "容器"], "weight": 0.7, "kind": "hypernym"}
+{"term": "大语言模型", "expansions": ["大模型", "LLM", "Large Language Model"], "weight": 0.95, "kind": "bilingual"}
+{"term": "瞎编", "expansions": ["幻觉", "hallucination"], "weight": 0.88, "kind": "colloquial"}
+{"term": "脑补", "expansions": ["幻觉", "胡编"], "weight": 0.8, "kind": "colloquial"}
+{"term": "attention", "expansions": ["注意力机制", "Transformer", "自注意力"], "weight": 0.92, "kind": "bilingual"}
+{"term": "喂文档", "expansions": ["RAG", "检索增强生成", "知识库问答"], "weight": 0.85, "kind": "colloquial"}
+{"term": "口令", "expansions": ["提示词", "Prompt"], "weight": 0.78, "kind": "colloquial"}
+{"term": "调教模型", "expansions": ["微调", "fine-tuning"], "weight": 0.82, "kind": "colloquial"}
+{"term": "AI聊天机器人", "expansions": ["大模型", "LLM", "人工智能"], "weight": 0.7, "kind": "hypernym"}
+{"term": "人工智能", "expansions": ["大模型", "LLM", "生成式AI"], "weight": 0.65, "kind": "hypernym"}
+{"term": "词元", "expansions": ["Token", "大模型", "上下文窗口"], "weight": 0.85, "kind": "synonym"}
+{"term": "查资料再回答", "expansions": ["RAG", "检索增强生成"], "weight": 0.84, "kind": "colloquial"}
+{"term": "一本正经胡说八道", "expansions": ["幻觉", "hallucination"], "weight": 0.9, "kind": "colloquial"}
+{"term": "prompt工程", "expansions": ["提示词工程", "Prompt Engineering", "提示词"], "weight": 0.88, "kind": "bilingual"}
+{"term": "黑窟窿", "expansions": ["黑洞", "事件视界"], "weight": 0.82, "kind": "colloquial"}
+{"term": "时间变慢了", "expansions": ["时间膨胀", "引力时间膨胀"], "weight": 0.9, "kind": "colloquial"}
+{"term": "意大利面效应", "expansions": ["潮汐力", "黑洞坠落", "事件视界"], "weight": 0.8, "kind": "colloquial"}
+{"term": "时间被拉慢了", "expansions": ["时间膨胀", "相对论"], "weight": 0.86, "kind": "colloquial"}
+{"term": "event horizon", "expansions": ["事件视界"], "weight": 0.96, "kind": "bilingual"}
+{"term": "black hole", "expansions": ["黑洞", "事件视界"], "weight": 0.96, "kind": "bilingual"}
+{"term": "Hawking radiation", "expansions": ["霍金辐射", "黑洞蒸发"], "weight": 0.95, "kind": "bilingual"}
+{"term": "gravitational waves", "expansions": ["引力波"], "weight": 0.95, "kind": "bilingual"}
+{"term": "time dilation", "expansions": ["时间膨胀"], "weight": 0.96, "kind": "bilingual"}
+{"term": "relativity", "expansions": ["相对论", "狭义相对论", "广义相对论"], "weight": 0.94, "kind": "bilingual"}
+{"term": "史瓦西半径", "expansions": ["事件视界", "黑洞形成条件"], "weight": 0.87, "kind": "synonym"}
+{"term": "时空隧道", "expansions": ["虫洞", "黑洞"], "weight": 0.74, "kind": "synonym"}
+{"term": "黑洞蒸发", "expansions": ["霍金辐射", "黑洞"], "weight": 0.88, "kind": "synonym"}
+{"term": "选框架", "expansions": ["React", "Vue", "前端框架选型"], "weight": 0.9, "kind": "colloquial"}
+{"term": "TS", "expansions": ["TypeScript"], "weight": 0.96, "kind": "bilingual"}
+{"term": "JS", "expansions": ["JavaScript", "TypeScript"], "weight": 0.88, "kind": "bilingual"}
+{"term": "Vue3", "expansions": ["Vue"], "weight": 0.95, "kind": "synonym"}
+{"term": "Nextjs", "expansions": ["Next.js", "SSR"], "weight": 0.92, "kind": "colloquial"}
+{"term": "服务端渲染", "expansions": ["SSR", "Next.js"], "weight": 0.94, "kind": "bilingual"}
+{"term": "单页应用", "expansions": ["SPA", "CSR"], "weight": 0.94, "kind": "bilingual"}
+{"term": "首屏优化", "expansions": ["前端性能优化", "SSR", "代码分割"], "weight": 0.89, "kind": "synonym"}
+{"term": "网页卡到爆", "expansions": ["前端性能优化", "重渲染", "懒加载"], "weight": 0.86, "kind": "colloquial"}
+{"term": "白屏", "expansions": ["SPA", "首屏性能", "前端性能优化"], "weight": 0.85, "kind": "colloquial"}
+{"term": "前端框架", "expansions": ["React", "Vue", "Next.js"], "weight": 0.93, "kind": "hypernym"}
+{"term": "SEO收录", "expansions": ["SSR", "服务端渲染", "Next.js"], "weight": 0.88, "kind": "colloquial"}
+{"term": "Schrödinger's cat", "expansions": ["薛定谔的猫"], "weight": 0.97, "kind": "bilingual"}
+{"term": "薛猫", "expansions": ["薛定谔的猫"], "weight": 0.88, "kind": "colloquial"}
+{"term": "quantum entanglement", "expansions": ["量子纠缠"], "weight": 0.97, "kind": "bilingual"}
+{"term": "量子纠结", "expansions": ["量子纠缠"], "weight": 0.76, "kind": "colloquial"}
+{"term": "superposition", "expansions": ["叠加态"], "weight": 0.95, "kind": "bilingual"}
+{"term": "qubit", "expansions": ["量子比特", "叠加态"], "weight": 0.94, "kind": "bilingual"}
+{"term": "量子电脑", "expansions": ["量子计算"], "weight": 0.86, "kind": "colloquial"}
+{"term": "quantum computer", "expansions": ["量子计算"], "weight": 0.96, "kind": "bilingual"}
+{"term": "quantum mechanics", "expansions": ["量子力学"], "weight": 0.96, "kind": "bilingual"}
+{"term": "波函数坍缩", "expansions": ["叠加态", "量子力学"], "weight": 0.88, "kind": "synonym"}
+{"term": "同时是0和1", "expansions": ["叠加态", "量子计算"], "weight": 0.83, "kind": "colloquial"}
+{"term": "超光速通讯", "expansions": ["量子纠缠", "量子力学"], "weight": 0.81, "kind": "hypernym"}
+{"term": "小锁", "expansions": ["HTTPS", "TLS加密", "SSL证书"], "weight": 0.9, "kind": "colloquial"}
+{"term": "裸奔", "expansions": ["HTTP", "明文传输", "未加密连接"], "weight": 0.8, "kind": "colloquial"}
+{"term": "握手", "expansions": ["TLS握手", "密钥协商"], "weight": 0.86, "kind": "synonym"}
+{"term": "SSL", "expansions": ["TLS", "HTTPS", "SSL证书"], "weight": 0.92, "kind": "bilingual"}
+{"term": "HTTP Secure", "expansions": ["HTTPS"], "weight": 0.95, "kind": "bilingual"}
+{"term": "域名解析", "expansions": ["DNS", "IP地址"], "weight": 0.9, "kind": "synonym"}
+{"term": "公私钥", "expansions": ["非对称加密", "公钥", "私钥"], "weight": 0.88, "kind": "synonym"}
+{"term": "证书警告", "expansions": ["SSL证书过期", "TLS证书验证失败", "域名不匹配"], "weight": 0.87, "kind": "colloquial"}
+{"term": "404页面", "expansions": ["HTTP状态码404", "Not Found"], "weight": 0.9, "kind": "colloquial"}
+{"term": "服务器小黑屋", "expansions": ["403 Forbidden", "HTTP状态码403"], "weight": 0.78, "kind": "colloquial"}
+{"term": "网关坏了", "expansions": ["502 Bad Gateway", "HTTP状态码502"], "weight": 0.82, "kind": "colloquial"}
+{"term": "网址打不开", "expansions": ["网页加载失败", "DNS解析", "TCP连接"], "weight": 0.8, "kind": "hypernym"}
+{"term": "超文本传输协议", "expansions": ["HTTP"], "weight": 0.88, "kind": "synonym"}
+{"term": "续命水", "expansions": ["咖啡", "提神"], "weight": 0.82, "kind": "colloquial"}
+{"term": "喝咖啡犯困", "expansions": ["咖啡因代谢", "腺苷积累", "咖啡因耐受"], "weight": 0.88, "kind": "colloquial"}
+{"term": "美式", "expansions": ["美式咖啡", "浓缩咖啡加水"], "weight": 0.92, "kind": "synonym"}
+{"term": "拿铁", "expansions": ["拿铁咖啡", "Latte"], "weight": 0.93, "kind": "synonym"}
+{"term": "手冲", "expansions": ["手冲咖啡", "Pour Over"], "weight": 0.94, "kind": "colloquial"}
+{"term": "caffeine", "expansions": ["咖啡因"], "weight": 0.97, "kind": "bilingual"}
+{"term": "adenosine", "expansions": ["腺苷", "腺苷受体"], "weight": 0.96, "kind": "bilingual"}
+{"term": "对咖啡上瘾", "expansions": ["咖啡因耐受", "咖啡因依赖"], "weight": 0.85, "kind": "colloquial"}
+{"term": "提神饮料", "expansions": ["咖啡因", "咖啡", "功能饮料"], "weight": 0.8, "kind": "hypernym"}
+{"term": "下午咖啡崩溃", "expansions": ["咖啡因代谢", "腺苷反扑", "下午困倦"], "weight": 0.86, "kind": "colloquial"}
+{"term": "喝咖啡上头", "expansions": ["咖啡因", "心悸", "焦虑"], "weight": 0.84, "kind": "colloquial"}
+{"term": "Americano", "expansions": ["美式咖啡"], "weight": 0.97, "kind": "bilingual"}
+{"term": "记性", "expansions": ["记忆力"], "weight": 0.92, "kind": "colloquial"}
+{"term": "健忘", "expansions": ["记忆力", "海马体"], "weight": 0.85, "kind": "colloquial"}
+{"term": "艾宾浩斯", "expansions": ["艾宾浩斯遗忘曲线"], "weight": 0.95, "kind": "synonym"}
+{"term": "Ebbinghaus forgetting curve", "expansions": ["艾宾浩斯遗忘曲线"], "weight": 0.98, "kind": "bilingual"}
+{"term": "海马区", "expansions": ["海马体"], "weight": 0.9, "kind": "synonym"}
+{"term": "hippocampus", "expansions": ["海马体"], "weight": 0.98, "kind": "bilingual"}
+{"term": "dopamine", "expansions": ["多巴胺"], "weight": 0.98, "kind": "bilingual"}
+{"term": "快乐素", "expansions": ["多巴胺"], "weight": 0.78, "kind": "colloquial"}
+{"term": "短时记忆", "expansions": ["短期记忆", "记忆力"], "weight": 0.94, "kind": "synonym"}
+{"term": "长时记忆", "expansions": ["长期记忆", "记忆力"], "weight": 0.94, "kind": "synonym"}
+{"term": "背了就忘", "expansions": ["艾宾浩斯遗忘曲线", "记忆力"], "weight": 0.82, "kind": "colloquial"}
+{"term": "脑容量", "expansions": ["记忆力", "大脑"], "weight": 0.76, "kind": "hypernym"}
+{"term": "睡不着", "expansions": ["失眠", "入睡困难", "睡眠"], "weight": 0.95, "kind": "colloquial"}
+{"term": "熬大夜", "expansions": ["熬夜", "睡眠不足"], "weight": 0.9, "kind": "colloquial"}
+{"term": "生物钟", "expansions": ["昼夜节律", "褪黑素"], "weight": 0.88, "kind": "colloquial"}
+{"term": "melatonin", "expansions": ["褪黑素"], "weight": 0.98, "kind": "bilingual"}
+{"term": "insomnia", "expansions": ["失眠"], "weight": 0.97, "kind": "bilingual"}
+{"term": "circadian rhythm", "expansions": ["昼夜节律"], "weight": 0.96, "kind": "bilingual"}
+{"term": "deep sleep", "expansions": ["深度睡眠", "睡眠"], "weight": 0.94, "kind": "bilingual"}
+{"term": "褪黑激素", "expansions": ["褪黑素"], "weight": 0.92, "kind": "synonym"}
+{"term": "夜猫子", "expansions": ["熬夜", "昼夜节律偏晚"], "weight": 0.8, "kind": "colloquial"}
+{"term": "作息乱了", "expansions": ["昼夜节律紊乱", "失眠", "熬夜"], "weight": 0.86, "kind": "colloquial"}
+{"term": "助眠", "expansions": ["褪黑素", "失眠改善", "睡眠"], "weight": 0.78, "kind": "synonym"}
+{"term": "补觉", "expansions": ["熬夜后恢复", "睡眠偿还", "睡眠"], "weight": 0.84, "kind": "colloquial"}
+{"term": "睡眠卫生", "expansions": ["失眠改善", "睡眠习惯", "睡眠"], "weight": 0.75, "kind": "hypernym"}
+{"term": "撸铁", "expansions": ["力量训练", "增肌"], "weight": 0.9, "kind": "colloquial"}
+{"term": "瘦身", "expansions": ["减脂", "减肥"], "weight": 0.85, "kind": "synonym"}
+{"term": "掉肉", "expansions": ["减脂", "减肥"], "weight": 0.8, "kind": "colloquial"}
+{"term": "cardio", "expansions": ["有氧运动", "跑步"], "weight": 0.92, "kind": "bilingual"}
+{"term": "calorie deficit", "expansions": ["热量缺口", "减脂"], "weight": 0.95, "kind": "bilingual"}
+{"term": "TDEE", "expansions": ["每日总能量消耗", "热量缺口", "基础代谢"], "weight": 0.9, "kind": "bilingual"}
+{"term": "fat loss", "expansions": ["减脂", "减肥"], "weight": 0.95, "kind": "bilingual"}
+{"term": "HIIT", "expansions": ["高强度间歇训练", "有氧运动"], "weight": 0.88, "kind": "bilingual"}
+{"term": "节食", "expansions": ["热量缺口", "减肥"], "weight": 0.76, "kind": "colloquial"}
+{"term": "大肚腩", "expansions": ["减脂", "局部减脂"], "weight": 0.78, "kind": "colloquial"}
+{"term": "增肌减脂", "expansions": ["力量训练", "蛋白质", "减脂"], "weight": 0.86, "kind": "synonym"}
+{"term": "蛋白粉", "expansions": ["蛋白质", "增肌"], "weight": 0.82, "kind": "synonym"}
+{"term": "减肥餐", "expansions": ["减脂饮食", "热量缺口", "蛋白质"], "weight": 0.83, "kind": "colloquial"}
+{"term": "拖延", "expansions": ["拖延症"], "weight": 0.92, "kind": "synonym"}
+{"term": "懒癌", "expansions": ["拖延症", "时间管理"], "weight": 0.78, "kind": "colloquial"}
+{"term": "犯懒不想动", "expansions": ["拖延症"], "weight": 0.85, "kind": "colloquial"}
+{"term": "番茄钟", "expansions": ["番茄工作法"], "weight": 0.95, "kind": "synonym"}
+{"term": "pomodoro", "expansions": ["番茄工作法"], "weight": 0.94, "kind": "bilingual"}
+{"term": "procrastination", "expansions": ["拖延症"], "weight": 0.93, "kind": "bilingual"}
+{"term": "flow state", "expansions": ["心流"], "weight": 0.9, "kind": "bilingual"}
+{"term": "deep work", "expansions": ["专注力", "心流"], "weight": 0.88, "kind": "bilingual"}
+{"term": "注意力不集中", "expansions": ["专注力"], "weight": 0.9, "kind": "colloquial"}
+{"term": "刷手机停不下来", "expansions": ["时间管理", "专注力"], "weight": 0.82, "kind": "colloquial"}
+{"term": "自控力差", "expansions": ["时间管理", "专注力"], "weight": 0.8, "kind": "colloquial"}
+{"term": "提不起劲", "expansions": ["拖延症", "专注力"], "weight": 0.76, "kind": "colloquial"}
+{"term": "效率", "expansions": ["时间管理", "专注力", "番茄工作法"], "weight": 0.7, "kind": "hypernym"}
+{"term": "费曼法", "expansions": ["费曼学习法"], "weight": 0.92, "kind": "synonym"}
+{"term": "Feynman Technique", "expansions": ["费曼学习法"], "weight": 0.95, "kind": "bilingual"}
+{"term": "费慢学习法", "expansions": ["费曼学习法"], "weight": 0.7, "kind": "synonym"}
+{"term": "active recall", "expansions": ["主动回忆"], "weight": 0.95, "kind": "bilingual"}
+{"term": "spaced repetition", "expansions": ["间隔重复"], "weight": 0.95, "kind": "bilingual"}
+{"term": "背了就忘", "expansions": ["间隔重复", "主动回忆"], "weight": 0.85, "kind": "colloquial"}
+{"term": "假学习", "expansions": ["学习效率", "费曼学习法"], "weight": 0.82, "kind": "colloquial"}
+{"term": "以教促学", "expansions": ["费曼学习法"], "weight": 0.88, "kind": "synonym"}
+{"term": "输出倒逼输入", "expansions": ["费曼学习法", "主动回忆"], "weight": 0.8, "kind": "colloquial"}
+{"term": "艾宾浩斯复习法", "expansions": ["间隔重复"], "weight": 0.9, "kind": "synonym"}
+{"term": "提取练习", "expansions": ["主动回忆"], "weight": 0.87, "kind": "synonym"}
+{"term": "只划线不复习", "expansions": ["读书笔记", "学习效率"], "weight": 0.78, "kind": "colloquial"}
+{"term": "快速学会新东西的方法", "expansions": ["学习效率", "费曼学习法"], "weight": 0.75, "kind": "hypernym"}
+{"term": "利滚利", "expansions": ["复利"], "weight": 0.92, "kind": "colloquial"}
+{"term": "每月自动买基金", "expansions": ["定投", "指数基金"], "weight": 0.88, "kind": "colloquial"}
+{"term": "DCA", "expansions": ["定投"], "weight": 0.95, "kind": "bilingual"}
+{"term": "dollar-cost averaging", "expansions": ["定投"], "weight": 0.96, "kind": "bilingual"}
+{"term": "compound interest", "expansions": ["复利"], "weight": 0.97, "kind": "bilingual"}
+{"term": "备用金", "expansions": ["应急金", "理财"], "weight": 0.9, "kind": "synonym"}
+{"term": "应急钱", "expansions": ["应急金"], "weight": 0.85, "kind": "colloquial"}
+{"term": "宽基", "expansions": ["指数基金", "定投"], "weight": 0.89, "kind": "synonym"}
+{"term": "沪深300", "expansions": ["指数基金"], "weight": 0.93, "kind": "synonym"}
+{"term": "ETF", "expansions": ["指数基金", "定投"], "weight": 0.86, "kind": "bilingual"}
+{"term": "房奴", "expansions": ["买房", "租房"], "weight": 0.78, "kind": "colloquial"}
+{"term": "租售比", "expansions": ["买房", "租房"], "weight": 0.84, "kind": "synonym"}
+{"term": "攒钱", "expansions": ["理财", "定投"], "weight": 0.76, "kind": "hypernym"}
+{"term": "CV", "expansions": ["简历"], "weight": 0.95, "kind": "bilingual"}
+{"term": "resume", "expansions": ["简历"], "weight": 0.95, "kind": "bilingual"}
+{"term": "换工作", "expansions": ["跳槽", "求职"], "weight": 0.88, "kind": "colloquial"}
+{"term": "跑路", "expansions": ["跳槽", "离职"], "weight": 0.75, "kind": "colloquial"}
+{"term": "海投", "expansions": ["投简历", "求职", "简历"], "weight": 0.82, "kind": "colloquial"}
+{"term": "大公司", "expansions": ["大厂", "头部企业"], "weight": 0.85, "kind": "hypernym"}
+{"term": "初创团队", "expansions": ["创业公司"], "weight": 0.84, "kind": "synonym"}
+{"term": "managing up", "expansions": ["向上管理", "沟通"], "weight": 0.9, "kind": "bilingual"}
+{"term": "STAR", "expansions": ["STAR法则", "结构化表达"], "weight": 0.92, "kind": "bilingual"}
+{"term": "面试挂了", "expansions": ["面试", "面试失败"], "weight": 0.86, "kind": "colloquial"}
+{"term": "简历石沉大海", "expansions": ["简历", "初筛未通过"], "weight": 0.8, "kind": "colloquial"}
+{"term": "跟老板汇报", "expansions": ["向上管理", "沟通", "汇报"], "weight": 0.84, "kind": "colloquial"}
+{"term": "indie hacker", "expansions": ["独立开发", "独立开发者"], "weight": 0.95, "kind": "bilingual"}
+{"term": "MVP", "expansions": ["最小可行产品", "MVP验证"], "weight": 0.96, "kind": "bilingual"}
+{"term": "一人公司", "expansions": ["独立开发", "副业"], "weight": 0.88, "kind": "synonym"}
+{"term": "搞副业", "expansions": ["副业", "独立产品"], "weight": 0.9, "kind": "colloquial"}
+{"term": "自嗨", "expansions": ["伪需求", "未验证想法"], "weight": 0.85, "kind": "colloquial"}
+{"term": "造个小工具赚钱", "expansions": ["独立产品", "小工具变现"], "weight": 0.82, "kind": "colloquial"}
+{"term": "第一个用户咋来", "expansions": ["冷启动", "种子用户"], "weight": 0.88, "kind": "colloquial"}
+{"term": "出海卖工具", "expansions": ["海外冷启动", "海外市场定价"], "weight": 0.86, "kind": "colloquial"}
+{"term": "怎么变现", "expansions": ["变现", "付费转化", "定价策略"], "weight": 0.9, "kind": "synonym"}
+{"term": "订阅制软件", "expansions": ["SaaS", "订阅变现"], "weight": 0.89, "kind": "hypernym"}
+{"term": "种草获客", "expansions": ["内容冷启动", "私域转化"], "weight": 0.8, "kind": "colloquial"}
+{"term": "先做个简陋版", "expansions": ["MVP", "最小可行产品"], "weight": 0.84, "kind": "colloquial"}
+{"term": "下厨", "expansions": ["做饭", "炒菜"], "weight": 0.93, "kind": "colloquial"}
+{"term": "做菜", "expansions": ["炒菜", "家常菜"], "weight": 0.9, "kind": "synonym"}
+{"term": "家常便饭", "expansions": ["家常菜", "做饭"], "weight": 0.88, "kind": "synonym"}
+{"term": "西红柿炒蛋", "expansions": ["番茄炒蛋", "家常菜"], "weight": 0.97, "kind": "synonym"}
+{"term": "空炸", "expansions": ["空气炸锅", "做饭"], "weight": 0.82, "kind": "colloquial"}
+{"term": "air fryer", "expansions": ["空气炸锅"], "weight": 0.99, "kind": "bilingual"}
+{"term": "stir fry", "expansions": ["炒菜", "火候"], "weight": 0.96, "kind": "bilingual"}
+{"term": "meal prep", "expansions": ["备餐", "做饭"], "weight": 0.93, "kind": "bilingual"}
+{"term": "seasoning", "expansions": ["调味"], "weight": 0.91, "kind": "bilingual"}
+{"term": "烹饪", "expansions": ["做饭", "炒菜", "调味"], "weight": 0.8, "kind": "hypernym"}
+{"term": "爆炒", "expansions": ["炒菜", "火候"], "weight": 0.86, "kind": "synonym"}
+{"term": "黑暗料理", "expansions": ["做饭", "家常菜"], "weight": 0.78, "kind": "colloquial"}
+{"term": "自助游", "expansions": ["自由行", "独立旅行"], "weight": 0.92, "kind": "colloquial"}
+{"term": "自己去玩", "expansions": ["自由行", "日本旅游"], "weight": 0.86, "kind": "colloquial"}
+{"term": "FIT", "expansions": ["自由行", "Free Independent Traveller"], "weight": 0.95, "kind": "bilingual"}
+{"term": "Japan trip", "expansions": ["日本旅游", "日本自由行"], "weight": 0.94, "kind": "bilingual"}
+{"term": "西瓜卡", "expansions": ["Suica", "交通卡"], "weight": 0.93, "kind": "colloquial"}
+{"term": "JR Pass", "expansions": ["日本铁路通票", "新干线"], "weight": 0.95, "kind": "bilingual"}
+{"term": "关西", "expansions": ["京都", "大阪", "奈良", "Kansai"], "weight": 0.9, "kind": "hypernym"}
+{"term": "关东", "expansions": ["东京", "横滨", "Kanto"], "weight": 0.9, "kind": "hypernym"}
+{"term": "踩雷", "expansions": ["避坑", "旅行误区"], "weight": 0.85, "kind": "colloquial"}
+{"term": "廉航", "expansions": ["低成本航空", "LCC", "机票"], "weight": 0.88, "kind": "synonym"}
+{"term": "一个人去", "expansions": ["独自旅行", "Solo travel"], "weight": 0.89, "kind": "bilingual"}
+{"term": "攻略", "expansions": ["旅行规划", "自由行攻略"], "weight": 0.9, "kind": "synonym"}
+{"term": "铲屎官", "expansions": ["养猫", "宠物"], "weight": 0.92, "kind": "colloquial"}
+{"term": "毛孩子", "expansions": ["宠物", "养猫", "养狗"], "weight": 0.9, "kind": "colloquial"}
+{"term": "狗子", "expansions": ["养狗", "宠物"], "weight": 0.88, "kind": "colloquial"}
+{"term": "猫主子", "expansions": ["养猫", "宠物"], "weight": 0.85, "kind": "colloquial"}
+{"term": "小猫咪", "expansions": ["养猫", "猫粮"], "weight": 0.82, "kind": "synonym"}
+{"term": "猫饲料", "expansions": ["猫粮", "宠物"], "weight": 0.86, "kind": "synonym"}
+{"term": "打疫苗", "expansions": ["疫苗"], "weight": 0.93, "kind": "colloquial"}
+{"term": "猫三联", "expansions": ["疫苗", "养猫"], "weight": 0.9, "kind": "synonym"}
+{"term": "cat vs dog", "expansions": ["养猫", "养狗"], "weight": 0.88, "kind": "bilingual"}
+{"term": "pet", "expansions": ["宠物", "养猫", "养狗"], "weight": 0.84, "kind": "bilingual"}
+{"term": "新手养宠", "expansions": ["宠物", "养猫", "养狗"], "weight": 0.87, "kind": "hypernym"}
+{"term": "宠物粮", "expansions": ["猫粮", "宠物"], "weight": 0.8, "kind": "hypernym"}

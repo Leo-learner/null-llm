@@ -1,0 +1,20 @@
+# Rust build artifacts
+engine/target/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Compiled binary index & edge bundle (rebuilt in <1s via `make index && make export-edge`)
+data/index/
+worker/public/edge-pack.json
+
+# Runtime mutable logs
+data/gaps.jsonl
+data/gaps_filled.jsonl
+eval/last_benchmark.json
+
+# OS files
+.DS_Store
+*.swp

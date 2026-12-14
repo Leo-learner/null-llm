@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NullLLM — Zero-LLM Pure-Data Conversational Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Instrumentation Header -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">Ø</div>
+        <div class="brand-text">
+          <div class="brand-row">
+            <span class="brand-name">NullLLM</span>
+            <span class="badge-zero">0 LLM · 0 GPU · 0 NEURAL</span>
+          </div>
+          <span class="brand-sub">Pure-Data mmap Retrieval &amp; Discourse Assembly Engine</span>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" id="globalStats">
+        <div class="stat-pill">
+          <span class="stat-label">ATOMS</span>
+          <span class="stat-val" id="statAtoms">—</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">VOCAB</span>
+          <span class="stat-val" id="statVocab">—</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">INDEX</span>
+          <span class="stat-val" id="statBytes">—</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">AVG LATENCY</span>
+          <span class="stat-val accent" id="statAvgMs">—</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">GAPS</span>
+          <span class="stat-val warn" id="statGaps">0</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn-ghost" id="btnNewChat" title="开始新对话（清空多轮状态栈）">新对话</button>
+        <button class="btn-ghost" id="btnReload" title="热重载二进制索引">重载索引</button>
+        <button class="btn-xray active" id="btnToggleXray" aria-pressed="true">
+          <span class="dot"></span>
+          X-Ray 透视
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <div class="workspace" id="workspace">
+      <!-- Chat Column -->
+      <main class="chat-pane">
+        <div class="chat-scroll" id="chatScroll">
+          <!-- Empty State -->
+          <section class="empty-state" id="emptyState">
+            <div class="empty-kicker">EXPERIMENTAL ZERO-NEURAL CONVERSATION</div>
+            <h1 class="empty-title">不靠神经网络，<br />用纯数据逼近生成式 AI</h1>
+            <p class="empty-desc">
+              运行时零大模型、零显卡、零矩阵推理。每一次回复都在毫秒内由 Rust 引擎通过
+              <strong>BM25 倒排索引 + 同义概念图 + 静态词向量查表 + 轻量篇章拼装器</strong>
+              实时合成，并支持多轮指代消解与知识缺口自进化。
+            </p>
+
+            <div class="prompt-grid">
+              <button class="prompt-card" data-prompt="Python 和 Rust 有什么区别？分别适合什么场景？">
+                <span class="prompt-tag">对比拼装 + 多轮起点</span>
+                <span class="prompt-text">Python 和 Rust 有什么区别？分别适合什么场景？</span>
+              </button>
+              <button class="prompt-card" data-prompt="最近天天晚上睡不着怎么办？">
+                <span class="prompt-tag">口语同义图扩展</span>
+                <span class="prompt-text">最近天天晚上睡不着怎么办？</span>
+              </button>
+              <button class="prompt-card" data-prompt="你好，你是不是大模型？你和 ChatGPT 有什么区别？">
+                <span class="prompt-tag">拟人闲聊</span>
+                <span class="prompt-text">你好，你是不是大模型？你和 ChatGPT 有什么区别？</span>
+              </button>
+              <button class="prompt-card" data-prompt="请解释一下黑洞的时间膨胀效应，举个通俗例子">
+                <span class="prompt-tag">复合意图拼装</span>
+                <span class="prompt-text">请解释一下黑洞的时间膨胀效应，举个通俗例子</span>
+              </button>
+              <button class="prompt-card" data-prompt="新手想科学减肥，跑步和撸铁怎么搭配？">
+                <span class="prompt-tag">跨词义召回</span>
+                <span class="prompt-text">新手想科学减肥，跑步和撸铁怎么搭配？</span>
+              </button>
+              <button class="prompt-card" data-prompt="请分析北宋王安石变法对当代去中心化金融的启示">
+                <span class="prompt-tag">诚实兜底 + 缺口入队</span>
+                <span class="prompt-text">请分析北宋王安石变法对当代去中心化金融的启示</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Messages Container -->
+          <div class="messages" id="messages"></div>
+        </div>
+
+        <!-- Composer -->
+        <div class="composer-wrap">
+          <div class="followup-bar" id="followupBar"></div>
+          <form class="composer" id="chatForm">
+            <textarea
+              id="chatInput"
+              rows="1"
+              placeholder="输入任意问题，或追问「那第二个难学吗？」「举个例子」体验多轮指代消解..."
+              autocomplete="off"
+            ></textarea>
+            <button type="submit" class="btn-send" id="btnSend" aria-label="发送">
+              <span>发送</span>
+              <span class="kbd">↵</span>
+            </button>
+          </form>
+          <div class="composer-foot">
+            <span>OpenAI 兼容端点：<code>POST /v1/chat/completions</code></span>
+            <span>点击任意回复卡片可在右侧透视该轮检索与拼装路径</span>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right X-Ray Inspection Panel -->
+      <aside class="xray-pane" id="xrayPane">
+        <div class="xray-header">
+          <div>
+            <div class="xray-title">X-Ray 运行时透视</div>
+            <div class="xray-sub" id="xraySubtitle">发送一条消息以查看实时检索引擎遥测</div>
+          </div>
+          <span class="xray-mode-badge" id="xrayModeBadge">IDLE</span>
+        </div>
+
+        <div class="xray-body" id="xrayBody">
+          <div class="xray-empty">
+            <p>这里会逐帧解剖 NullLLM 如何在 <strong>0 LLM / 0 GPU</strong> 条件下生成回复：</p>
+            <ul>
+              <li>毫秒级耗时拆解（解析 / 检索 / 拼装）</li>
+              <li>多轮状态栈 &amp; 指代消解改写轨迹</li>
+              <li>同义词 / 概念图扩展命中的边</li>
+              <li>被拼装原子块的 BM25 / Graph / StaticVec 分数</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="xray-footer" id="xrayFooter">
+          <button class="btn-gaps" id="btnViewGaps">查看离线补数缺口队列 (<span id="gapBtnCount">0</span>)</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Gap Queue Modal -->
+  <div class="modal-backdrop hidden" id="gapsModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3>自进化数据飞轮 · 离线补数队列</h3>
+          <p>运行时低置信度或未覆盖的问题会自动记录到 <code>data/gaps.jsonl</code></p>
+        </div>
+        <button class="btn-ghost" id="btnCloseGaps">关闭</button>
+      </div>
+      <div class="modal-cmd">
+        <code>python3 pipeline/fill_gaps.py &amp;&amp; python3 pipeline/build_index.py</code>
+      </div>
+      <div class="modal-list" id="gapsList"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
